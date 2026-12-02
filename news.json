@@ -1,23 +1,37 @@
 {
-  "updatedLabel": "30 de novembro de 2026",
+  "updatedLabel": "02 de dezembro de 2026",
   "items": [
+    {
+      "cat": "premios",
+      "titulo": "Escritório de arquitetura de Brasília vence prêmio internacional de 'Firma do Ano'; veja projetos",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTXVrUVpVT2FEZk0tTnBSTUNuVmZDZ254eGxIV0R4UExhbmptdmFhbHRBcm40ODVvclVvaTF5N2FqbXpCMkg1V1dnUERrU3RmckF6YXJsVDlKNG0zVGlucXUyR1g5UXAza1pWSEtHTDZqRWU2UGtELTdLQWdSY2dlRDNPTDNudFgyWF9jejlGLWxlcUhQMDQxQUFQNUlfSFM4SHp2Nm5CeEZITHFnLUphaXIzeEpCZWxhbTN3V0FrYWF1bjBHR3RfMExEOEZEekIxN0lRQTQzQlJqZHVSVHY4ckdCSjA1OS10RXVCMlM4RnV3UdIBgAJBVV95cUxOTjlFSEJoR3ZqUnBuVldkY2JRQTVwdVhtZGFtWFRhRzdDckF2ME9xUHZmNWoxMm9PbC1wc3plU2pBMG5KR2djb3dBbUVoVkNsbXVzS0p2cWhUeTVHTGQ1bER3ZF9XVEh0bEU0clphemVHRWdQaWtFMDlOUlhCYW11c1F4NzgxUjRhM0VPWkhtQ3ZiWXZzM091M3ZCaVN4VF9hb3RFc0pzX1ZERllabkMxME9BWGk2TnR3MkZrUHIxa2tTdGlYWDlIUTdQc2dEUENoSUpubDZRUkVEdEZ0d0NNV002blg4MXFMM0NuV3E4Z04wMWg5SFFPMGJMNXN0dlN2?oc=5",
+      "fonte": "G1",
+      "data": "2 dez 2026",
+      "sk": 20261202
+    },
+    {
+      "cat": "eventos",
+      "titulo": "Como a arquitetura brasileira adapta cidades e moradias após enchentes extremas",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZzN6bjlIa3cyWGQ1YllKZmw4eGpGMERtdlNCcU9vN3ptTzdLRnViRHdrckRySjJBVjRZMlBickxqeWNxREEycmdyYnBJQWNmQXpybXZjVi1YbXhYT2s5YUtkckRQS2NZcGx1N2p6UDhSLTc4NWRMOXgyZlZRMUVmcWxqbjJfWHdIeW5hTGVLeUdJcHNwc1Z6eDEzb1R4X0hoVGJBS2xJaXY2ZlE5MThlQjAyUnpPaXREMFR4RWFhcw?oc=5",
+      "fonte": "Midiamax",
+      "data": "1 dez 2026",
+      "sk": 20261201
+    },
+    {
+      "cat": "profissao",
+      "titulo": "CAU cria carta de boas práticas para Faculdades de Arquitetura e Urbanismo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHpTQ202ZHpaQzYyUGZ2djdiSklSbDBGbGRqVC1vSkE5NzNvYWFfcThVeTcyQW5HcHR0b3RiekdESm5TOEcwcXdOb0dFS3FqaTJQVU11UWFBbG9scTJnMVZfX3k5Z2Nsc0t1T3hBbXFwQmRqLUJ0V2s3UUhTRjZmcTBOOUZ2NUlGSWQzTFJEMXZickpESE42bTNMdjM?oc=5",
+      "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
+      "data": "30 nov 2026",
+      "sk": 20261130
+    },
     {
       "cat": "premios",
       "titulo": "RLA Arquitetura conquista pódio nacional no Prêmio Posto Mais Bonito do Brasil",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQandWRzFVMWZ3dEtvdTdCTkJILWlucHgwNjRESE9iYTJ4NE82ZzJyd2RYeklmODZOTTV5Z3hnTk95bDR3cGx2OGhrRGtqUzlwWDY3MlQ1dHJ0Vndhc0VrcGJwbHF4aWNmdDduVVR6TzI2ZDFibnlCdVpVYXV1N2xVUEZLTy11X01HUnFKWmVEQ2lqLWZHSXBhUHFxZDdjU0MzdDZrZTlnZW9mRjVTNWtRWHBINVdOVlE1ZEhqaDE2RHQ5SVBreEdpSFpsUXF4VkJEbFZqZlhR?oc=5",
       "fonte": "JC",
       "data": "30 nov 2026",
-      "sk": 20261130,
-      "resumo": "A RLA Arquitetura alcançou uma posição de destaque nacional no Prêmio Posto Mais Bonito do Brasil."
-    },
-    {
-      "cat": "tendencias",
-      "titulo": "Árvore de Natal: tendências de decoração para todos os estilos e bolsos",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFBLVE43eDBLTTdQS2F4Zml2YzIwcmlfaUlpOFRoWDJ6bTA1T3NLVkU0TC1yX0s4ekxHb2FnUDV4MjNwaXBidE1iNU5VR3ZucTFPWFhmUFlrZUNDUUthZkZnMm5XSnE4TWZKOElSYy1QQW9yenUtNFVuLTctMm9uYjN6c2JQNl85Y21mREc0TnljLWZVWXA3bXhWN3ZZMzRCelZ3MlFuTjBGM1lBbWxr?oc=5",
-      "fonte": "viva.com.br",
-      "data": "30 nov 2026",
-      "sk": 20261130,
-      "resumo": "A matéria aborda as tendências de decoração para árvores de Natal, oferecendo opções para diversos estilos e orçamentos."
+      "sk": 20261130
     },
     {
       "cat": "profissao",
@@ -25,8 +39,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNThUZXZSVFd6ZUpGTlQxZVQ3WDZDVFp3ZnkwLXlvNkg5Nms3eVVMOUlFSGhOaEdqeGZFQzhZRHpiVXJZb0tLU2xjUGFwM25oeVQ2ODJiTXRrMmJwXzhvdGVoaVRhXzVVQzlIRkJyM28tRDJ2R2RMajZjZDVrZWY2amNlaFpmYkpTZXRPdVg0UThzTmF0eklqVG9yVXF1cnpWUWZ2RVVlMktIRjdiZnc?oc=5",
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "27 nov 2026",
-      "sk": 20261127,
-      "resumo": "A Ocupação Mariana Crioula foi agraciada com o Mérito FNA 2026, em reconhecimento à sua trajetória de luta pelo direito à moradia."
+      "sk": 20261127
     },
     {
       "cat": "premios",
@@ -34,8 +47,7 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwR0t2ZnY1T0xjUS1TSHhDV3YzbUFkTTl5S010Y3M3NXVLRENCX0hqMlR1bHFHRUVCMWFBRDdJaC1hVmRQaUZZSS1hVG90MHBQNDZIeWlma29ENXFTdWRFMTlBeE9hMEFBSGk2djc2N2ExcE9JWS1Gb2xGdEtFTWc?oc=5",
       "fonte": "ES Brasil",
       "data": "27 nov 2026",
-      "sk": 20261127,
-      "resumo": "Uma residência do Espírito Santo foi premiada em uma competição internacional de arquitetura."
+      "sk": 20261127
     },
     {
       "cat": "profissao",
@@ -43,8 +55,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHQxbzhMSk5kbVVCc1FVUDlOWWpzdWlVcTduX2NqbnpDQWt4a2hNemJpcFZLN0tNUll4NHhPVFZfaHFBX2dzMnhTMU8wS09nS3FhaHhWY1R2cVo0WTgxWWlFMHhTSjFfMTJmdmpBbXpZRHdaeGlRQ2FuNFFoaVE2ajFnS2NXTl9ud3dPazhYdV9MN2QwMUFEV3VIam9DSFY4RXZMbg?oc=5",
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "25 nov 2026",
-      "sk": 20261125,
-      "resumo": "Um encontro nacional de sindicatos de arquitetos e urbanistas, realizado no Rio de Janeiro, teve como temas centrais o direito à cidade e a moradia digna."
+      "sk": 20261125
     },
     {
       "cat": "profissao",
@@ -52,8 +63,7 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTTQ1NlNJUXZhbFltU1lnVE56djFEbEZmazdHQkZSZEhSNW9tVnl3OGtJT1Z2ZEJMSFpjQ3VMdENhUm5XN1k4eW5VU2pXQ2g3VkFqLTdjd19HLU96dU5ua2E5YTF3b1VuUGxnTk5SMjJhenZYM3BZRXlZU3AyeU1pRDBYLTRpdU5IQ202M3N3RmI0SkJ4UnJJ?oc=5",
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "25 nov 2026",
-      "sk": 20261125,
-      "resumo": "A notícia destaca a trajetória de Ricardo Corrêa, que será homenageado com o Prêmio FNA 2026."
+      "sk": 20261125
     },
     {
       "cat": "profissao",
@@ -61,8 +71,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbTB5V25fYmo3OWpVRUphTmR1VTZLazdhU1BGbUE2NFVFcGhhOHJLeHp4M0VUY2pxakdPR1p6cEdWZV93RlMyd0RTeWdiMmRhQ3lYMTBNSHRLaUViU0FCNVB3RWh4TVF6enE2Ujk3bkxQemxaaE1uWC14NEx3endSTnZOaDhJS2hpVEtxX2VDZThaSVhETXQ4aHhiVFNWampWakV5VU51WG1zTUtzYTRxVVNn?oc=5",
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "24 nov 2026",
-      "sk": 20261124,
-      "resumo": "Álvaro Pedrotti, eleito Arquiteto e Urbanista do Ano de 2026, é reconhecido por sua dedicação à promoção da moradia digna."
+      "sk": 20261124
     },
     {
       "cat": "tendencias",
@@ -70,8 +79,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLU02aFhVaWpGazJlQktYbXRqa0tGR2VmLUhsY0J2M29zZV83Y0tKUzhUa1J6Q2t6MkFnVVpoN0FnSnBaYkU4NDlMQlJGN016cTAxZ3FsUjVIZFJEOVVqaG93RWtISlZ6SDJpdjJORnpGT2w2eThVVzhjaktlaGZFcS1nWQ?oc=5",
       "fonte": "issoebrasil.com.br",
       "data": "24 nov 2026",
-      "sk": 20261124,
-      "resumo": "O artigo apresenta cinco tendências que devem se destacar no campo da arquitetura e decoração no ano de 2027."
+      "sk": 20261124
     },
     {
       "cat": "tendencias",
@@ -79,26 +87,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPZFViQXhfZzJjdnhwR2MtcThmWXpLZEFOWGVaU1FCcXpEdVU5cjliSFN2R3gzVmRVYVRjOGgxM24zSVNzSE4zTFBIOHFySDduSWl1OWoyb3lHWXFQSDhaQ1M4OV9TYVktQkZBQnFCdldSa01YMUJIcWMzTmR4RW9JUEhmeW1LanNHZGNHNkZDYS01YTRzaF9zQ2tnX1c1SFgxZDBweGtCTEZFMDN0OVBQRU1WeXVsZFFEQWRDdm85U2J4cTNXZ2YtZlVsREY4c21xekVKWEJhaF9nQlF4Z2pHWDBqSlZhY2ptM0ZxUmRISHN4N1Rkbm1kYzl3R0I3Zm1vN0FyM0hsb3I0aFhJeEJUaWJFSERiUQ?oc=5",
       "fonte": "Sala da Notícia",
       "data": "23 nov 2026",
-      "sk": 20261123,
-      "resumo": "A empresa Placas do Brasil encerra o ano de 2026 com expansão nacional, reconhecimento no setor industrial e presença em eventos importantes."
-    },
-    {
-      "cat": "premios",
-      "titulo": "Com árvore no centro e sem telas, cozinha projetada entre Pantanal e Cerrado disputa prêmio internacional de arquitetura",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMU5VamVSUk5tcGdfbjdPWXd3WWhZemJ5a0VBLWl2T3AzV2lHMktJZmh1VVFGckRXMzc2SkZyYjZLNHU5OUZ3aHY1NTY5d1NZZGhzZml6TGtZbmtsNWlPNzRJMXZnLU9MbDdZVmR4a3piNEVPa2RxOFgwaU5lRVRFdWlPd3EtbE5aY3hrWXdxVVpHam1vVlFqSmZFUzJCNExzQXNPV242S1BOUjdiTXNwX3R3SmViQ1NHVjg5MjVrSVJuS2dIVFR4ZHNHbHJ5LWVMY3ZkTm5MNHpMcFU5Qk5Da0hPaksxNE9SZjhzMHM2QUpXMmdOSGx3TG9xNTh6T0VrWFgxQ2U3SFdRYm1qLTVyVWlCX1BNZ9IBpAJBVV95cUxPc3VJdUxLeXZGRGRTbFk5UUFhYlRLNzVCT3BsWm5WRWtzNkZVS2VaY0szSDJVczNxLW1GTlJlNlpzdy1rcEhaUE93UUt2NHkwN3ltM3VuSnNlUEk0dmp1TEtsZWN5b0Vma0kxWmFDb2IwWWhFOFE0MW5YLVZXMnM2cDc5VlJmUlozWV9qYWdZNld6UUlUM1lFTkY2MHdoRjJqMDJMZVRfbm1QMUp6VnU3UmRNQnoyOFEzS3NmQ2l2Z1VNUldobDVUVmZ0RzRlUmlKaXY0NmpQeUFibnNlWXlBdkhlV1AtM0xCS1l5aTJla0Q1eFRZdXJsRmpGRjZCdElQWlFTYjNrVVBOV0FfTkpTc3NGVk5uak5KRWF3am4xVXlLSnBO?oc=5",
-      "fonte": "G1",
-      "data": "20 nov 2026",
-      "sk": 20261120,
-      "resumo": "Uma cozinha, projetada com uma árvore central e sem telas, localizada entre o Pantanal e o Cerrado, está concorrendo a um prêmio internacional de arquitetura."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "CAU/BR disponibiliza plataforma Contrate um Arquiteto para a sociedade",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMU1ZU0dmNV8yMEYxbTQzVlJCMlR6VXltVkVkMnpJU0Jsd0dTdkEyd3laN0U2ZTdWdUZ4ZGZadkp6YVhVNkNfZ3JtUFh0Y2JvWnhDdERiN2pad0lOUEdFalZGVmZlTkk0Z2VoQ1pyWjJnU2V6cVVKZHV4M1FoTUhKNTdjRklOdnk4RDVCYllKVHR1X1RadXNN?oc=5",
-      "fonte": "Conselho de Arquitetura e Urbanismo (CAU/BR)",
-      "data": "19 nov 2026",
-      "sk": 20261119,
-      "resumo": "O Conselho de Arquitetura e Urbanismo do Brasil (CAU/BR) lançou a plataforma \"Contrate um Arquiteto\", visando facilitar o acesso da sociedade a profissionais."
+      "sk": 20261123
     },
     {
       "cat": "premios",
@@ -106,17 +95,15 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSURvTlVHSTdRU3RwUUtBdVk2SWVkX1RJRko3MUlkWnZKOHVBSjVSRFByaE8yWHB6NVNPOTVBV3FCNC10OUhTRXlaZy1PNUUtakJBVVdVYXZMTmZYNWpRa3NXWFF2MHB5d2ZnWDNwZGRfWlZjU0Y2S252MDNBQnNJSzREb21aMExu?oc=5",
       "fonte": "Revista PROJETO",
       "data": "19 nov 2026",
-      "sk": 20261119,
-      "resumo": "O arquiteto Gustavo Utrabo foi o vencedor do prêmio Record Awards 2026."
+      "sk": 20261119
     },
     {
       "cat": "eventos",
-      "titulo": "\"Mãos ao Chão\" representa Portugal na Bienal de Veneza 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTEwVEVRM1pOaEdFVE5OYnRjdWhfSVdBMk0wZ0liLVgyNHBhM0N1M3N1RzJGV2dfM19NNXhYWG8zUnNndml4Z2hHdTBpNEhhRmZ0alFWelJFdTAtU3k0bFVZWEE2WllQWGhQX1doUF9kZ2NQeFZwRzJKM3loTGJsd3Y1U3E4cm5KTXZJMXFMNDc2RmpWYW1UaWptdXhCRmdvYkRKWjNaZlo3V1dsaUlzNmhtZHNFS3p2eHRN?oc=5",
-      "fonte": "Observador",
-      "data": "17 nov 2026",
-      "sk": 20261117,
-      "resumo": "O projeto \"Mãos ao Chão\" foi selecionado para representar Portugal na Bienal de Veneza em 2027."
+      "titulo": "CASACOR Paraíba 2026: os ambientes em destaques e tudo sobre a mostra",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX1RObV9SWWhtNWxReXVKTWJBTGZSWGR6OWxxbmo5WlJmRjBselY2ZTZFa0FtQVNRR3pTNVQ2dHd6V0hWeG8tSHZMWEVBZ2xWZTVYb1VqQnB2NGo5WU8wVmtXT1VlMzBYOHBtbDhKeXd0SFZiMWlfNndHTENJSXpSWGY2WUxzRUJvM1BtWXotNGpCQW9May1GRmVNaC1rSG5IZ3JYclNPQzBEN081UjZRcU1OeDk4dGpSUlY5T1NDYTI5dHc3Q2xkVlNRLWFRdng50gHfAUFVX3lxTE5NSUp6SElPb2d4TzJERjN3Nk44VTBBbFZmYTVjOTRBUHNpLTdaZlFKbkRua3dUZmgyTk9aUXlfODVsZ2xqLWVzLVhGcnFNc1FzMUJwT3hCU0lBSnhvaHZUVTVNd3NfX2M0RmFkNW9zWnhwMlZxNDFJWVhyNVh4QTBEWUF0QWxhMVdpRUVHRDNhSnZueldYRUpQbFhiNXNiYm0wNFVVb0NKZVhJSENGLWUybkJxR2VORnRyeFRsUDhyS1lUYVJGbVVqNWV0am5kMmgxay1kUkdSZGU2QkN2b2s?oc=5",
+      "fonte": "Casa e Jardim",
+      "data": "18 nov 2026",
+      "sk": 20261118
     },
     {
       "cat": "tendencias",
@@ -124,8 +111,7 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HU3ROUzd6UXNyNW9YNVVXbEhidUVpZlQySWtCaVVJalpfVlBCcl9fSEg3NmhidlZ2ZzBsV0pTUGtSd0owUkR3cmpnQUdId3d4N3BDREdRb1p0TnVYZEYwTFllelk2RzE3MnYwVFk3UkQ?oc=5",
       "fonte": "ELLE Brasil",
       "data": "15 nov 2026",
-      "sk": 20261115,
-      "resumo": "A matéria lista as tendências de decoração que prometem ganhar destaque e se consolidar no ano de 2027."
+      "sk": 20261115
     },
     {
       "cat": "eventos",
@@ -133,17 +119,7 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV3pJQmVENFZ6ZnRKZGRUSnNGdG9oamJGUW1FbEdJbWhhLU56TTUtLXVkV01sYl9xRVlDWE5LaG1LaWsxUFFjTTkyNlJyM1lFanZwdUNLdmExRnZxQXg2UWFJcElGRU5WUzRCdTJSRXVOajJGcnRyZ2oxZXg5ckdia2V2bXNOZzJRSXg3d0dOTndEc0xFdEp1YQ?oc=5",
       "fonte": "Moon BH",
       "data": "13 nov 2026",
-      "sk": 20261113,
-      "resumo": "Um congresso do ICP em Belo Horizonte reuniu especialistas para discutir temas como governança criminal e segurança."
-    },
-    {
-      "cat": "premios",
-      "titulo": "CAU/PE divulga indicados ao Prêmio Acácio Gil Borsoi 2026; votação está aberta",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGdwckZqTmplSkYtUUxBQWNZbkg2UFMwWXRFNDZPRFN3VjRsTVhEeWd4a0lzMk01VFZpNk9ETUFVVkNLdGQ1YUgwelNaUVM3Ml9PaExUV3N4WUplXzFIYmItd0JJRTEwd2N2Um54MHFmLThFRXhHZ3NUS0Z3NDNNRHEyYV9nWThIVE52RGRMVEtqU1M5YnhKZ3VjU1BQSU84?oc=5",
-      "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
-      "data": "12 nov 2026",
-      "sk": 20261112,
-      "resumo": "O CAU/PE anunciou os indicados ao Prêmio Acácio Gil Borsoi 2026, e a votação para a escolha dos vencedores já está aberta."
+      "sk": 20261113
     },
     {
       "cat": "eventos",
@@ -151,8 +127,23 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc252RlJ5b2s3cGs0Yk9MY003X3hhTVAyWGxQb2Q2cUVBZ1FaM2V3czEtUkNmN2xYN2lMdTg5a0F6NnQ3b3hsRDE2UjRkVTNxLWRoQUF2LTdGRU9Bb3JUOS1qNU1iQ1FBek55SjNSd0NQUzIzZnpxaS1HWkJWVmEtZ3ZmSjdkTlFtc2ZoZzI1Tm1wV1Vybl9KaWRBam1qN3FDekdGZ1FR?oc=5",
       "fonte": "Universidade Atitus",
       "data": "12 nov 2026",
-      "sk": 20261112,
-      "resumo": "Uma professora da Universidade Atitus apresentou sua pesquisa durante o 19º Congresso da IUMS."
+      "sk": 20261112
+    },
+    {
+      "cat": "eventos",
+      "titulo": "CASACOR Pernambuco 2026: tudo sobre a mostra e os ambientes em destaque",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmZ4U1ppNUNOWUZlRXdoUnJTc0ViMjRPMnFoMF91R3h6TVJxZDhZQzdUUERsMUlmTWxpdUZNcndMWVpJWUJlc2xmRWtrSjFiblVtYlM5UzF3YVZxVXNfLW9hWHNONG9sZktYRzExMG00RzNMeWJ1ZUMwLUZPb01zZnZwZlRKblBzLW9hRk5CNWxLV2FERnUxVHBfOVl0QlRLR2tIQ0tVNlpGTXB6dW1ONEFyRFdBS29Ham94eHpKWmNRRFExdDBMc0F3cU54U3RsTWo40gHiAUFVX3lxTE5OX2FYQmxQcmhNSF9CMnRwb1VpT0ZZMHR6RWhRYVZCV2hLM19NYlp0aHFnZmU5TGh0aGtqM0VhTTBCNDktbWgxSWtJTThFMWdDLU82MXMtQUk3RGRPLVVDWC1YZm5nRTlsaF9OeG94NmpFNXB5MHZmQzJmcDNRRFBrek9mNjcwWWxwQnJZTERmejN0akx3TEZTRkFFYktTZUU1LVJ6T3hkdVMxT1RvejRjbzRMQlZTMnd6LS1VWjZMZTJ0d1R5YVJzbnZ2czR3WFRmVExLVFJwSU5Mb1NJTGVFaFE?oc=5",
+      "fonte": "Casa e Jardim",
+      "data": "12 nov 2026",
+      "sk": 20261112
+    },
+    {
+      "cat": "premios",
+      "titulo": "Prêmio Deca Reconhece A Trajetória Premiada Da Arquiteta Débora Aguiar Na Arquitetura Brasileira",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdkNRRDNndW11Y1gtOGJXRUZMR2ZITUpOaEtsMlpYQlhGWm9lSE9oY2FoU0t6VndWcDBQYkplLW1uZGFtRkdnUDFPQUE0NXZOazNySmVibGlUbnN3MVAyWF9sdWRNaHZlMElCTmR5VWhReTN6VXdrSDZFUzd2SFBzMVE0YzI4YTZqVWpNSGdnempLTUhRMkhKNVQtT1I1NG1FQXZuOXQwUVY3T3EwZlVfYkxnLV9yNG5hV3RtWG5Ham44ZVNfWkltbWpXQWlQT0wwN0dCemFn?oc=5",
+      "fonte": "Forbes Brasil",
+      "data": "11 nov 2026",
+      "sk": 20261111
     },
     {
       "cat": "tendencias",
@@ -160,26 +151,15 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTElleVJCd25XQnZ2SUFpTWY0N0NkbUlENFZqaG5ZRXo4S210SE1OSERZcURVOXp6bV9Ia1FHWmhfSjVoWVBlLWFFUTJxOEgyLVRTMDBwSGFtd2J6eHZ6Sm5oemo3V0psU21hT3J4eHFPWnVTd1czcldDT3cwMjc2V3A0V2xBX3d2TXNocXo5OUZrU3VtbFpVR21kR1IzZTNSa0UwRzRieHhfWjktaXhxUnFFd09IbGk5T3p5VkpydU1hTXdkZVc2OQ?oc=5",
       "fonte": "CNN Brasil",
       "data": "11 nov 2026",
-      "sk": 20261111,
-      "resumo": "A cor \"Sol da Meia-Noite\" é apontada como uma forte tendência para dominar os setores de decoração e moda em 2027."
+      "sk": 20261111
     },
     {
-      "cat": "eventos",
-      "titulo": "Bienal de Arquitetura premia projeto que cuida de Brumadinho",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXByblpFMUFKc3VkaTZzQXdQMERTVGs4cmlxRnJxeE1SdTBES1pGTm1kMUFmdzFWM1NQdEtmbXIyckZnMzZuMmlYS2c1anpFekZsWTNPdUV1R2k4akg3ZHo0bUVJdkZyc3lLQVluUUVUUTdLbHJSTlZTczlyNnpPU3lIZ2ltS1JPSUZOdnR3bGl2b1AxUlF5S082SFZjZzc1QUtYSnQ0MGgyaWUx?oc=5",
-      "fonte": "TV Sim Brasil",
-      "data": "7 nov 2026",
-      "sk": 20261107,
-      "resumo": "Um projeto voltado para Brumadinho foi reconhecido e premiado na Bienal de Arquitetura."
-    },
-    {
-      "cat": "eventos",
-      "titulo": "Última semana da CASACOR Rio: Special Sale tem peças dos ambientes com até 50% de desconto",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGxjUm5PNzVNN29Jai1oU0tYelRNdHpPSGFuckREVmNnNXZSdzNLeWdwQlRqWk5NZ1VHLVhpTHJhcHBxa0lvRkZZUDJkMm8tZ00tSU1rU2NVRUVsekpLa2ZoeDZJRmVZNDFoRzNGOGJvQ3VZdlprR1ZLVFJYNVc3VldaQUJVUXo0dXp0VGhfdXJkd1M0?oc=5",
-      "fonte": "Casa Cor",
-      "data": "4 nov 2026",
-      "sk": 20261104,
-      "resumo": "A CASACOR Rio está em sua última semana, oferecendo um Special Sale com descontos de até 50% em peças dos ambientes expostos."
+      "cat": "tendencias",
+      "titulo": "Hub Hotel DesignX, tendências na arquitetura e hoteleira",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOXzZyc1ZCUlV3d0xTeFlZNDJja0NQUFFlRGYtNnFNb1g2N1Rlb3RSVldXQTAza3E1UGN4bVlCYUFXbWlMc1B6YUNUOUlheldZanB0SjViUlJfSHNJWTl4NUl4dGlIWWNUdHBxMENCakxVVGNIbDFMc3JwVUIxWFEza3ZOVU1PY3dnVlA3ZUNB?oc=5",
+      "fonte": "Revista Hotéis",
+      "data": "10 nov 2026",
+      "sk": 20261110
     }
   ]
 }
