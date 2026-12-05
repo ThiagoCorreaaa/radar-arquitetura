@@ -1,6 +1,24 @@
 {
-  "updatedLabel": "04 de dezembro de 2026",
+  "updatedLabel": "05 de dezembro de 2026",
   "items": [
+    {
+      "cat": "premios",
+      "titulo": "Brasileiros conquistam prêmio internacional de arquitetura",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFE5Y1N0R2E4WUpBTWtJVEZvS1RNM19URDRRY3B3b1lPVkFiYjFWcHJ4ekMxREk2ZmtMd2tFNzhvanppV3pXVXltQjg0TFBHb2xoQ2o4bnI4UHN2ZHpQWWNYTzZYdW5vRVltbnVoU3FfamlSXy1LNVVWVTlqcFJtdEtiZkozNzluQTJYTTdvUTdlMmkta0s2UUdOZk10clNkdG53ZHNfMNIBrAFBVV95cUxNcTAza0F3UFBMMDZreGdUdFdYSTZON3pYNDA1d3ViWDllWkNtMmh2dUxET2VZZ18wQnlhZkF2WWNNeDJQMkRpRkxlQm1JZmtTZlpGWVRuaElBQVdSVHNQOWN2ZzVwQ2FfLW1qWk1ZbEo5MGFVZ3dZdGxBVlpEVVdtbkF1N1NJQXI2TGs5ZmUyZ0JPZXZ5Tk9wbllQWEdLVXZxUjZxTDBvemJfR0Vl?oc=5",
+      "fonte": "CicloVivo",
+      "data": "4 dez 2026",
+      "sk": 20261204,
+      "resumo": "Profissionais brasileiros do setor de arquitetura foram contemplados em uma premiação de repercussão internacional."
+    },
+    {
+      "cat": "premios",
+      "titulo": "Iluminação do Palácio Gustavo Capanema (RJ) vence prêmio internacional",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOWZrMDZpdlp0RExHa2ZEY3JBVHZfUl9JdGNMTmJCR09lYnpsSk5SVGQtckV2MFdubjJnaHpueWtZSnFULXU2dUZpRkQzd0t2b0VTdlQzOXc4SU1nRll4di1ySzEwQ2NVS01hQzhDYVlZSzItb2hFVUxvTmlZRjJfbi0yai1iZjlyMDEwMmhzSUttanNkV29ZNnpQeWtzM2x3ZzZWbWg5U1lyTmJMR2c1dEhNOXVnS1da?oc=5",
+      "fonte": "GOV.BR",
+      "data": "4 dez 2026",
+      "sk": 20261204,
+      "resumo": "O projeto de iluminação concebido para o Palácio Gustavo Capanema, no Rio de Janeiro, recebeu reconhecimento em uma premiação internacional."
+    },
     {
       "cat": "profissao",
       "titulo": "Moradia digna e direito à cidade são pauta de encontro sindical de arquitetos no RJ - CUT",
@@ -8,16 +26,16 @@
       "fonte": "CUT - Central Única dos Trabalhadores",
       "data": "3 dez 2026",
       "sk": 20261203,
-      "resumo": "Um encontro sindical de arquitetos realizado no Rio de Janeiro colocou em debate pautas voltadas à promoção de moradia digna e ao direito à cidade."
+      "resumo": "Representantes sindicais da categoria de arquitetos reuniram-se no Rio de Janeiro para discutir ações voltadas à moradia digna e ao direito à cidade."
     },
     {
-      "cat": "premios",
-      "titulo": "Morador de Canela conquista prêmio internacional de iluminação",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTlBNOGplWklURXJrbmlEeVZkM0RFWlFVTzNENkZXSERqa0pQSDI0R1E2T05aOFpTUXpISDVFZDRlX1ZLa19WcDJELW9zNGptQ1YzVXBKV2hUX1FoaTZySjQ3dTY4U2wtdzBLN0RKanRNSm0ya3ZoUXVlSHRmUENfYmlLalg1R2djcmNEV1R1bVByR3FaakpmZDBzOVY1SWt2WFQ1TEJB?oc=5",
-      "fonte": "Portal da Folha",
+      "cat": "profissao",
+      "titulo": "Seminário Nacional debate o fortalecimento da política habitacional brasileira",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONnEwUmU5YVhYeF9sYzQwNXRvbF9ObUpHRktqbGtsTktEbHdJbTJXSzNOXzRhNXpvN0pvUm1aSm1OWXp4ZUZ5UXJfRHZ6dk9PUkt3YUh5M1Qzdi1TUW1sN2VyZ2hST2dGRklLaWFjUFZEVlAzTkJyQU5WRWtEekpudFhqYllzaTNFLVlrMDYzVzRYb2xVSnp5Q0tjd2E1Tzg?oc=5",
+      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "3 dez 2026",
       "sk": 20261203,
-      "resumo": "Um morador do município de Canela foi contemplado com uma premiação internacional com foco em soluções de iluminação."
+      "resumo": "Um seminário nacional promovido no setor debateu alternativas e propostas para consolidar e fortalecer as políticas habitacionais no país."
     },
     {
       "cat": "premios",
@@ -26,16 +44,7 @@
       "fonte": "G1",
       "data": "2 dez 2026",
       "sk": 20261202,
-      "resumo": "Um escritório de arquitetura sediado em Brasília recebeu o prêmio internacional de \"Firma do Ano\" em reconhecimento ao seu trabalho."
-    },
-    {
-      "cat": "tendencias",
-      "titulo": "Univates participa do lançamento de nova edição da revista CasaPolo, em Encantado",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTJxbE1tMndBQm5SMWxGZUJfVjNCODh1a0VsOHFnVlF3d0czZm9zQlZsbXI0dWJyNTVLRVFBQlVTVXVtTlBsN3RnQTZsMGRHcEdDSWZfWldvR3Z5NGZRODIyamppc2tGMVZXclIxQlhKWXVwcFlnRVRVVWZUbm5oZlNUUWtBRTJFanRYQmR1dDlmdy1RMHpFZmtucmtmdkhWRHdVcUNLS1dKaVNOdGhoMEZDOXY?oc=5",
-      "fonte": "Univates",
-      "data": "2 dez 2026",
-      "sk": 20261202,
-      "resumo": "A Univates integrou as atividades de lançamento da nova edição da revista CasaPolo, ocorrido na cidade de Encantado."
+      "resumo": "Um escritório brasiliense de arquitetura conquistou o título internacional de 'Firma do Ano' pelo conjunto de suas obras."
     },
     {
       "cat": "eventos",
@@ -44,16 +53,7 @@
       "fonte": "Midiamax",
       "data": "1 dez 2026",
       "sk": 20261201,
-      "resumo": "A reportagem analisa as respostas e adaptações desenvolvidas pela arquitetura brasileira para readequar cidades e residências após impactos de inundações graves."
-    },
-    {
-      "cat": "premios",
-      "titulo": "RLA Arquitetura conquista pódio nacional no Prêmio Posto Mais Bonito do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQandWRzFVMWZ3dEtvdTdCTkJILWlucHgwNjRESE9iYTJ4NE82ZzJyd2RYeklmODZOTTV5Z3hnTk95bDR3cGx2OGhrRGtqUzlwWDY3MlQ1dHJ0Vndhc0VrcGJwbHF4aWNmdDduVVR6TzI2ZDFibnlCdVpVYXV1N2xVUEZLTy11X01HUnFKWmVEQ2lqLWZHSXBhUHFxZDdjU0MzdDZrZTlnZW9mRjVTNWtRWHBINVdOVlE1ZEhqaDE2RHQ5SVBreEdpSFpsUXF4VkJEbFZqZlhR?oc=5",
-      "fonte": "JC",
-      "data": "30 nov 2026",
-      "sk": 20261130,
-      "resumo": "O escritório RLA Arquitetura foi premiado em nível nacional ao alcançar o pódio na disputa do concurso Posto Mais Bonito do Brasil."
+      "resumo": "A arquitetura nacional tem desenvolvido soluções e adaptações para tornar cidades e residências mais resilientes a enchentes e desastres climáticos."
     },
     {
       "cat": "profissao",
@@ -62,7 +62,7 @@
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "27 nov 2026",
       "sk": 20261127,
-      "resumo": "A mobilização histórica da Ocupação Mariana Crioula em prol do acesso à habitação foi reconhecida com a concessão do Mérito FNA 2026."
+      "resumo": "A trajetória de luta pelo acesso à habitação da Ocupação Mariana Crioula foi reconhecida com a concessão da honraria Mérito FNA 2026."
     },
     {
       "cat": "premios",
@@ -71,16 +71,7 @@
       "fonte": "ES Brasil",
       "data": "27 nov 2026",
       "sk": 20261127,
-      "resumo": "Um projeto residencial localizado no Espírito Santo foi condecorado com um prêmio internacional de arquitetura."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "Conheça a trajetória de Ricardo Corrêa, homenageado com o Prêmio FNA 2026",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTTQ1NlNJUXZhbFltU1lnVE56djFEbEZmazdHQkZSZEhSNW9tVnl3OGtJT1Z2ZEJMSFpjQ3VMdENhUm5XN1k4eW5VU2pXQ2g3VkFqLTdjd19HLU96dU5ua2E5YTF3b1VuUGxnTk5SMjJhenZYM3BZRXlZU3AyeU1pRDBYLTRpdU5IQ202M3N3RmI0SkJ4UnJJ?oc=5",
-      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
-      "data": "25 nov 2026",
-      "sk": 20261125,
-      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas destacou a carreira de Ricardo Corrêa por ocasião de sua homenagem no Prêmio FNA 2026."
+      "resumo": "Um projeto residencial localizado no Espírito Santo foi premiado em um concurso internacional de arquitetura."
     },
     {
       "cat": "tendencias",
@@ -89,7 +80,7 @@
       "fonte": "Sala da Notícia",
       "data": "23 nov 2026",
       "sk": 20261123,
-      "resumo": "A Placas do Brasil encerra 2026 consolidando sua expansão comercial pelo país e seu reconhecimento no setor industrial."
+      "resumo": "A empresa Placas do Brasil marca o ano de 2026 expandindo suas atividades pelo país e obtendo destaque no setor industrial."
     },
     {
       "cat": "eventos",
@@ -98,16 +89,7 @@
       "fonte": "Unifor",
       "data": "22 nov 2026",
       "sk": 20261122,
-      "resumo": "Promovido pela Pós-Unifor, o evento discutiu as formas pelas quais o planejamento arquitetônico pode contribuir para o bem-estar e a saúde."
-    },
-    {
-      "cat": "premios",
-      "titulo": "Gustavo Utrabo vence o Record Awards 2026",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSURvTlVHSTdRU3RwUUtBdVk2SWVkX1RJRko3MUlkWnZKOHVBSjVSRFByaE8yWHB6NVNPOTVBV3FCNC10OUhTRXlaZy1PNUUtakJBVVdVYXZMTmZYNWpRa3NXWFF2MHB5d2ZnWDNwZGRfWlZjU0Y2S252MDNBQnNJSzREb21aMExu?oc=5",
-      "fonte": "Revista PROJETO",
-      "data": "19 nov 2026",
-      "sk": 20261119,
-      "resumo": "O arquiteto Gustavo Utrabo foi anunciado como o ganhador da premiação Record Awards 2026."
+      "resumo": "Um encontro promovido pelo programa de pós-graduação da Unifor discutiu a capacidade dos espaços arquitetônicos de gerar saúde e bem-estar para a população."
     },
     {
       "cat": "tendencias",
@@ -116,16 +98,16 @@
       "fonte": "HojePR",
       "data": "19 nov 2026",
       "sk": 20261119,
-      "resumo": "O artigo elenca cinco direções e tendências que devem influenciar as áreas de arquitetura e design de interiores no ano de 2027."
+      "resumo": "Publicação do portal HojePR reúne e analisa cinco das principais diretrizes e tendências para as áreas de arquitetura e decoração previstas para 2027."
     },
     {
-      "cat": "profissao",
-      "titulo": "CAU/BR adere ao Termo de Compromisso Cidadão do TCU com ações de habitação social",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWnBBampNb3FhSzlJWXYyekNsUXR1eEExU2RRbVFwTE9ENHpSY2VoR3JSblkzYWJMN25kVmRJN2dUWnNpN3MyX2tDYjJDYTI1emJrb2lSdVZCWllObUhrZUVpekhYOThMV2ZzMXFYZ0Iwd3dDMFVzWVZnd3l4NjUxc2ZXS1pSSTlaUkFwZW4tYTVuSlY0US1feDVJTm1iOXI1T2JXbnRn?oc=5",
-      "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
-      "data": "18 nov 2026",
-      "sk": 20261118,
-      "resumo": "O CAU/BR formalizou sua adesão ao Termo de Compromisso Cidadão junto ao TCU para colaborar com ações voltadas à habitação de interesse social."
+      "cat": "tendencias",
+      "titulo": "Estudantes de Design de Interiores da Univates visitam Mostra Glass 2026",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaThTZEZMcmp6cjBlT2pfZ0NacUNKdjRhcF9TczdEWTBnVk41djdTUE1aLUJJXzJoZnMtZy16WEtqcU9ob1pZdkJQbG1nNXVDOGdEdzl1Vzlabjk4ODJGVVRYQ2l2X1dscko3X0NXd2J3T1JMbG01Q3ZERHJaME0yWnBLcGx2ODR4U3g3bElkSHRRODRrcU1EV1J2RkppMWlqSWtzd04tRXA?oc=5",
+      "fonte": "Univates",
+      "data": "19 nov 2026",
+      "sk": 20261119,
+      "resumo": "Estudantes do curso de Design de Interiores da Univates realizaram uma visita técnica aos projetos apresentados na Mostra Glass 2026."
     },
     {
       "cat": "eventos",
@@ -134,7 +116,7 @@
       "fonte": "Casa e Jardim",
       "data": "18 nov 2026",
       "sk": 20261118,
-      "resumo": "A edição de 2026 da CASACOR Paraíba é apresentada com foco nas informações do evento e na exibição dos ambientes em destaque."
+      "resumo": "A cobertura da CASACOR Paraíba 2026 reúne informações sobre a realização do evento e os projetos arquitetônicos que se destacam nesta edição."
     },
     {
       "cat": "tendencias",
@@ -143,16 +125,16 @@
       "fonte": "Portobello Archtrends",
       "data": "18 nov 2026",
       "sk": 20261118,
-      "resumo": "A Portobello apoia as comemorações de 40 anos da CASACOR como patrocinadora, marcando presença em nove mostras espalhadas pelo território brasileiro."
+      "resumo": "A Portobello é a patrocinadora das celebrações de 40 anos da CASACOR, assegurando participação em nove mostras distribuídas pelo Brasil."
     },
     {
       "cat": "tendencias",
-      "titulo": "CONTEÚDO PATROCINADO por @dexco.oficial | Objetivo é estreitar ainda mais a relação com os profissionais do segmento de arquitetura e design de interiores.⁣ ⁣ 🔗 Leia mais em estadao.com.br⁣ ⁣ #ebs",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKNXVuT05qMzQ0OFBlSzFzWXY1dDluZ2U4dHdsY2R6QldUOGQtQ2M4dDVvLUFYZXY4M2Rfdm5GUGMydlRrc0VybDZuWEhkN0t5YUE?oc=5",
-      "fonte": "Instagram",
+      "titulo": "Dexco investe em experiências proprietárias e celebra os 80 anos da Deca em 2027",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM1VJUVhhRWRHRzFNQUh6dDdtc0ZEaG90ckZiQmoxWTJFdUZmV285V2x1Q1V0Uy0wb2R5LXJtSDhJdHRfdDYzMGtxNlpKUzVDR3BzMkpULWZLejhFWW9TblA5am5fRjl1UkRQQS1XbjRXWkhFNzRVZDkySk5hQ29RUC1SdlJhQlZGaDdzYXBYTC16U1BZd01uTzFnRlpfZ0YxQ0xqSTZfSG9lTlNoMU10aTIzVWtDUUh1bExTYXpVdDRYcVVS0gHKAUFVX3lxTE13TXZ0VW83TnJSaVBYTDdoX1lLanhiOWp5b3dweWJCcmZlSTNxSlVoLWc3MDhoUnJBczFOUC1vUUtjTDhBTnlSdlJ2cDFzS3pUTWZsNWpHaWFVano4RjlCQ1REd29WdXNsS3J4RUpRZzRxOW5iY1pBa0lDc2VmUzMyWW5EVGJRd3hBNmVLQS1uZHhHNVI3WUM0em83OVBLb3EzY3FzLVZBUkNqVjY4RWNFRGYzZXhRbzdBZFB4NXctQWg5N1NpQ1BVUkE?oc=5",
+      "fonte": "Estadão",
       "data": "18 nov 2026",
       "sk": 20261118,
-      "resumo": "Em ação voltada ao mercado profissional, a Dexco busca reforçar seu relacionamento e aproximação com arquitetos e designers de interiores."
+      "resumo": "A Dexco direciona aportes a experiências próprias de marca em preparação para comemorar os 80 anos da Deca em 2027."
     },
     {
       "cat": "profissao",
@@ -161,7 +143,7 @@
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "16 nov 2026",
       "sk": 20261116,
-      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas nomeou Álvaro Luiz Pedrotti com a distinção de Arquiteto e Urbanista do Ano de 2026."
+      "resumo": "Álvaro Luiz Pedrotti recebeu a distinção de Arquiteto e Urbanista do Ano de 2026 concedida pela Federação Nacional dos Arquitetos e Urbanistas."
     },
     {
       "cat": "eventos",
@@ -170,7 +152,7 @@
       "fonte": "Moon BH",
       "data": "13 nov 2026",
       "sk": 20261113,
-      "resumo": "Especialistas reuniram-se em Belo Horizonte durante congresso organizado pelo ICP para discutir temas de segurança pública e governança criminal."
+      "resumo": "Congresso organizado pelo ICP em Belo Horizonte reuniu especialistas com o objetivo de discutir questões de segurança pública e governança criminal."
     },
     {
       "cat": "eventos",
@@ -179,7 +161,25 @@
       "fonte": "Casa e Jardim",
       "data": "12 nov 2026",
       "sk": 20261112,
-      "resumo": "A matéria destaca os principais detalhes e os projetos espaciais de maior relevância presentes na edição 2026 da CASACOR Pernambuco."
+      "resumo": "A edição 2026 da CASACOR Pernambuco reúne detalhes da mostra e apresenta os principais ambientes e conceitos elaborados para o evento."
+    },
+    {
+      "cat": "premios",
+      "titulo": "Arquiteto formado pela UFAL Arapiraca vence prêmio internacional de arquitetura paisagista",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmtVdG45TkVMelNnanYyYXJCZ3pWYmRlTVlKdmFfbXBrMm9uQXdPM19vQWVsTG9rTy1oMUswRHIzOWFYTHV4RHEteXVGemNUbXJveVNpdUZWSEpaMnkxX3lKLVVSZEZqOTUtUjBWVjZnd29tY0wydExDbndkdktQWnUzNDZCRTY0TmdKYV8yZFJmRm5NelNlT1Z6RS1DU2ZFWkphVzhHdnVERXRaNEdmTzRkSF81X0hiUndr?oc=5",
+      "fonte": "Alagoas Notícia Boa",
+      "data": "1 nov 2026",
+      "sk": 20261101,
+      "resumo": "Um arquiteto formado no campus de Arapiraca da Universidade Federal de Alagoas foi laureado em uma premiação internacional de arquitetura paisagista."
+    },
+    {
+      "cat": "profissao",
+      "titulo": "FNA defende fortalecimento da assistência técnica à moradia em reunião com Geraldo Alckmin",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1Y4ZHNMNGtwV2tzWHpLcFR6YURTTS1TQXpnWFNMazg2dndOXzU5MFcyRUtUcGRRUXEyWEZ1T0VXbk9iUl91ejRSX2pKOUJ3eDc5eVRILWxuZWlaaTVCbWVPTzBWQ3F2RjZoSVhBU2pNNnVTd0d3RGhybFJaRWhYVUhwZFBsZnJCcTdkYnVQNFJ1Qm9CeU9EZkJHVjAtZTRBT0Z6bkp4S1JIUEdWZWEw?oc=5",
+      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
+      "data": "23 out 2026",
+      "sk": 20261023,
+      "resumo": "Integrantes da Federação Nacional dos Arquitetos e Urbanistas reuniram-se com Geraldo Alckmin para defender o avanço da assistência técnica voltada à habitação."
     }
   ]
 }
