@@ -1,6 +1,42 @@
 {
-  "updatedLabel": "09 de dezembro de 2026",
+  "updatedLabel": "10 de dezembro de 2026",
   "items": [
+    {
+      "cat": "profissao",
+      "titulo": "Políticas públicas habitacionais devem focar em moradias existentes",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelVwWkFETXR5bGwzNERhNWFTaXh5dUg3U2ZIN0lER3Q4VEtkeTM2TXI1U0djSUhnR3JicDZFdVVHX2RfUGNhUjdJVDVXMlhBTWVLSlhBMDJhamVmOENzOUo3bWh5T0RCcHF0VjlJZkFYQlFzT3VlSnN0cHZpUEdMM0xzTi10N2ZFVlNuOHZROUE?oc=5",
+      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
+      "data": "10 dez 2026",
+      "sk": 20261210,
+      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas defende que as políticas públicas habitacionais priorizem intervenções e melhorias em moradias já construídas."
+    },
+    {
+      "cat": "profissao",
+      "titulo": "Assistência Técnica é processo, não apenas projeto",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEUEpsRk9zNU0wWUJ1bVh3ZTcta0RGNXh1c1dRcmN4RGZTX1FtRUltQl81QWJ3VTFNd0Q5bTViakFrckhySGJ6Z2JHWTh1bHlSN1JzN0prZjRFcXV1ejVFSlFVcFdoYkduMjRqR0drampZenBlM19Pdw?oc=5",
+      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
+      "data": "10 dez 2026",
+      "sk": 20261210,
+      "resumo": "O debate promovido pela FNA aborda a assistência técnica habitacional como um processo social contínuo, superando a visão restrita à entrega de projetos."
+    },
+    {
+      "cat": "eventos",
+      "titulo": "Pavilhão do Brasil na Bienal de Arquitetura de Veneza anuncia curadores",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc2tEWXA0dEtsODhackgwX3NCTXJsaVZvME51WTEydlhQaFdhWXl2Y2l3VWNGeE1JY2pMY0dMVm5TX3JtQkpKT050QUtOQWJnLXFyanpiWHdYN2dacktNU2ktekY2dGZtd3R4VG1XMnE3QXpnSDRWUFg2TUthTE1Qa1AwNllBdVFsNmJjVDdsOU9Zb3RMeDh2QVVad2NSVi1WYUlrSXJ1WVpudHFVcEFWRlpCNHhZSVVMalZvclA5c1pSY28?oc=5",
+      "fonte": "Folha de S.Paulo",
+      "data": "10 dez 2026",
+      "sk": 20261210,
+      "resumo": "O Pavilhão do Brasil na Bienal de Arquitetura de Veneza definiu os profissionais que ficarão responsáveis pela curadoria de seu espaço na mostra."
+    },
+    {
+      "cat": "eventos",
+      "titulo": "Crise de memórias vai derrubar mercado de PCs e celulares em 2027, projeta IDC",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0JmejFvdnBHZHNrcVdub1lONXJ0NGJHZXgxS3puVVRHQVF5cldEYjdMZjZWRmU1WHNCSDYyeG9QalhScXJqdGtFWmlGSjJ6VkQ4SlhIODVHdnFEYllxTUZuc3lCRExacEVpZzhJRG1MZ09PdC1nd0o0UXpuMkgzdm82M2RGaklSUzZKNW1qRmF0NHpucTUyczVseHJ6bGlpSmdfVnJ6Nzlkakg5cFA5azMtTHBnYml3ejhjaHpaX2pkcHc5dGV2Z2tXemlWcEowSDJkM09R?oc=5",
+      "fonte": "Estadão",
+      "data": "10 dez 2026",
+      "sk": 20261210,
+      "resumo": "Segundo projeções da consultoria IDC, o mercado de computadores e smartphones deve enfrentar uma retração no ano de 2027 em decorrência de uma crise no setor de memórias."
+    },
     {
       "cat": "profissao",
       "titulo": "Fórum do Sul Global debate caminhos para fortalecer a assistência técnica e o direito à moradia",
@@ -8,7 +44,7 @@
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "9 dez 2026",
       "sk": 20261209,
-      "resumo": "O Fórum do Sul Global promoveu debates voltados ao fortalecimento da assistência técnica pública e à garantia do direito à moradia. O encontro buscou articular caminhos e estratégias para aprimorar o acesso à habitação digna."
+      "resumo": "O Fórum do Sul Global reuniu discussões focadas no fortalecimento de iniciativas de assistência técnica para assegurar o direito à moradia digna."
     },
     {
       "cat": "tendencias",
@@ -17,7 +53,7 @@
       "fonte": "Portobello Archtrends",
       "data": "9 dez 2026",
       "sk": 20261209,
-      "resumo": "Uma seleção reúne 20 apostas conceituais e estéticas que devem nortear o setor de arquitetura e decoração para o ano de 2027. O conteúdo destaca soluções de design e novas abordagens para espaços construídos."
+      "resumo": "Uma seleção reúne vinte tendências que devem orientar os projetos de arquitetura e decoração de interiores durante o ano de 2027."
     },
     {
       "cat": "profissao",
@@ -26,7 +62,7 @@
       "fonte": "Agência Brasil",
       "data": "8 dez 2026",
       "sk": 20261208,
-      "resumo": "A Agência Brasil conquistou o primeiro lugar no Prêmio CAU/DF de Jornalismo, concedido pelo Conselho de Arquitetura e Urbanismo do Distrito Federal. A premiação reconhece reportagens dedicadas a temáticas da arquitetura e da cidade."
+      "resumo": "A Agência Brasil conquistou a primeira colocação no Prêmio CAU/DF de Jornalismo, concedido pelo Conselho de Arquitetura e Urbanismo do Distrito Federal."
     },
     {
       "cat": "premios",
@@ -35,7 +71,7 @@
       "fonte": "CicloVivo",
       "data": "4 dez 2026",
       "sk": 20261204,
-      "resumo": "Profissionais brasileiros foram laureados em uma premiação internacional de arquitetura. O resultado evidencia o destaque de projetos nacionais em competições e plataformas globais."
+      "resumo": "Profissionais brasileiros da área de arquitetura foram condecorados em uma premiação internacional que celebrou a qualidade de suas criações."
     },
     {
       "cat": "premios",
@@ -44,16 +80,7 @@
       "fonte": "Governo Federal",
       "data": "4 dez 2026",
       "sk": 20261204,
-      "resumo": "O projeto de iluminação desenvolvido para o Palácio Gustavo Capanema, no Rio de Janeiro, foi premiado internacionalmente. A distinção valoriza a intervenção luminotécnica aplicada ao célebre edifício modernista."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "Moradia digna e direito à cidade são pauta de encontro sindical de arquitetos no RJ - CUT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQanZRbTE5MFhCSFE3dUtnVWdKTlcyV0tCMExNR0s4elJOYmdfZnByR05kV2k1dFI4azVNQjV4SGVsdUoyWGtSOF9FTDBXOHVmWDdpMkhSVTV2cjM3ME5kYmpCeHhyNGJmUXViOUhaU1JqZXcwNENuSkN2bVhZT2FOQzhvbHlObjRFeXlJNlExeWFUbWhpSndGQ1o0Y0dVbUo5WnJPR3RRNnd3Y1B5el9LRUJCVlhQZzgx?oc=5",
-      "fonte": "CUT - Central Única dos Trabalhadores",
-      "data": "3 dez 2026",
-      "sk": 20261203,
-      "resumo": "O direito à cidade e a busca por moradia digna foram os temas centrais de um encontro sindical de arquitetos sediado no Rio de Janeiro. O evento reuniu profissionais para articular pautas sociais e reivindicações da categoria."
+      "resumo": "O projeto luminotécnico desenvolvido para o histórico Palácio Gustavo Capanema, no Rio de Janeiro, foi laureado em uma premiação internacional."
     },
     {
       "cat": "tendencias",
@@ -62,7 +89,7 @@
       "fonte": "Curitiba Cult",
       "data": "3 dez 2026",
       "sk": 20261203,
-      "resumo": "Um compilado traz cinco tendências de decoração que prometem ganhar evidência nos lares em 2027. A seleção antecipa caminhos estilísticos e propostas para a composição de interiores."
+      "resumo": "Apresentam-se cinco tendências decorativas apontadas como grandes apostas para transformar e compor espaços ao longo de 2027."
     },
     {
       "cat": "premios",
@@ -71,34 +98,7 @@
       "fonte": "G1",
       "data": "2 dez 2026",
       "sk": 20261202,
-      "resumo": "Um escritório de arquitetura de Brasília foi eleito 'Firma do Ano' em uma premiação de abrangência internacional. A matéria apresenta os projetos concebidos pelo estúdio que fundamentaram o reconhecimento."
-    },
-    {
-      "cat": "eventos",
-      "titulo": "Como a arquitetura brasileira adapta cidades e moradias após enchentes extremas",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZzN6bjlIa3cyWGQ1YllKZmw4eGpGMERtdlNCcU9vN3ptTzdLRnViRHdrckRySjJBVjRZMlBickxqeWNxREEycmdyYnBJQWNmQXpybXZjVi1YbXhYT2s5YUtkckRQS2NZcGx1N2p6UDhSLTc4NWRMOXgyZlZRMUVmcWxqbjJfWHdIeW5hTGVLeUdJcHNwc1Z6eDEzb1R4X0hoVGJBS2xJaXY2ZlE5MThlQjAyUnpPaXREMFR4RWFhcw?oc=5",
-      "fonte": "Midiamax",
-      "data": "1 dez 2026",
-      "sk": 20261201,
-      "resumo": "A matéria analisa como arquitetos e urbanistas no Brasil vêm desenvolvendo projetos e adequando moradias para enfrentar enchentes severas. As propostas buscam soluções construtivas e de planejamento voltadas à resiliência climática."
-    },
-    {
-      "cat": "premios",
-      "titulo": "RLA Arquitetura conquista pódio nacional no Prêmio Posto Mais Bonito do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQandWRzFVMWZ3dEtvdTdCTkJILWlucHgwNjRESE9iYTJ4NE82ZzJyd2RYeklmODZOTTV5Z3hnTk95bDR3cGx2OGhrRGtqUzlwWDY3MlQ1dHJ0Vndhc0VrcGJwbHF4aWNmdDduVVR6TzI2ZDFibnlCdVpVYXV1N2xVUEZLTy11X01HUnFKWmVEQ2lqLWZHSXBhUHFxZDdjU0MzdDZrZTlnZW9mRjVTNWtRWHBINVdOVlE1ZEhqaDE2RHQ5SVBreEdpSFpsUXF4VkJEbFZqZlhR?oc=5",
-      "fonte": "JC",
-      "data": "30 nov 2026",
-      "sk": 20261130,
-      "resumo": "O escritório RLA Arquitetura conquistou posição de destaque no concurso nacional do Posto Mais Bonito do Brasil. A premiação destaca projetos arquitetônicos inovadores e funcionais nesse segmento comercial."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "Ocupação Mariana Crioula: trajetória de luta pelo direito à moradia recebe Mérito FNA 2026",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNThUZXZSVFd6ZUpGTlQxZVQ3WDZDVFp3ZnkwLXlvNkg5Nms3eVVMOUlFSGhOaEdqeGZFQzhZRHpiVXJZb0tLU2xjUGFwM25oeVQ2ODJiTXRrMmJwXzhvdGVoaVRhXzVVQzlIRkJyM28tRDJ2R2RMajZjZDVrZWY2amNlaFpmYkpTZXRPdVg0UThzTmF0eklqVG9yVXF1cnpWUWZ2RVVlMktIRjdiZnc?oc=5",
-      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
-      "data": "27 nov 2026",
-      "sk": 20261127,
-      "resumo": "A trajetória de luta pelo direito à moradia promovida pela Ocupação Mariana Crioula foi reconhecida com a concessão do Mérito FNA 2026. A distinção é outorgada pela Federação Nacional dos Arquitetos e Urbanistas."
+      "resumo": "Um escritório de arquitetura de Brasília recebeu reconhecimento no exterior ao conquistar o título internacional de 'Firma do Ano'."
     },
     {
       "cat": "premios",
@@ -107,7 +107,7 @@
       "fonte": "ES Brasil",
       "data": "27 nov 2026",
       "sk": 20261127,
-      "resumo": "Uma residência localizada no Espírito Santo foi condecorada em um prêmio internacional de arquitetura. A conquista evidencia a projeção da produção arquitetônica capixaba no cenário mundial."
+      "resumo": "Um projeto residencial localizado no Espírito Santo foi condecorado em uma importante premiação internacional do segmento de arquitetura."
     },
     {
       "cat": "tendencias",
@@ -116,16 +116,25 @@
       "fonte": "Casa Cor",
       "data": "26 nov 2026",
       "sk": 20261126,
-      "resumo": "A mostra CASACOR Paraíba 2026 reuniu seis tendências de destaque para interiores, incluindo o uso de madeiras escuras e a tonalidade marsala. Os elementos apontam referências de cores e acabamentos para compor os ambientes."
+      "resumo": "A edição de 2026 da CASACOR Paraíba destacou elementos estilísticos para interiores, como o uso de madeira escura e a tonalidade marsala."
     },
     {
       "cat": "profissao",
-      "titulo": "Conheça a trajetória de Ricardo Corrêa, homenageado com o Prêmio FNA 2026",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTTQ1NlNJUXZhbFltU1lnVE56djFEbEZmazdHQkZSZEhSNW9tVnl3OGtJT1Z2ZEJMSFpjQ3VMdENhUm5XN1k4eW5VU2pXQ2g3VkFqLTdjd19HLU96dU5ua2E5YTF3b1VuUGxnTk5SMjJhenZYM3BZRXlZU3AyeU1pRDBYLTRpdU5IQ202M3N3RmI0SkJ4UnJJ?oc=5",
+      "titulo": "Direito à cidade e moradia digna pautam encontro nacional de sindicatos de arquitetos e urbanistas no Rio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHQxbzhMSk5kbVVCc1FVUDlOWWpzdWlVcTduX2NqbnpDQWt4a2hNemJpcFZLN0tNUll4NHhPVFZfaHFBX2dzMnhTMU8wS09nS3FhaHhWY1R2cVo0WTgxWWlFMHhTSjFfMTJmdmpBbXpZRHdaeGlRQ2FuNFFoaVE2ajFnS2NXTl9ud3dPazhYdV9MN2QwMUFEV3VIam9DSFY4RXZMbg?oc=5",
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "25 nov 2026",
       "sk": 20261125,
-      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas apresentou a carreira de Ricardo Corrêa, homenageado com o Prêmio FNA 2026. O tributo celebra suas contribuições profissionais para o campo da arquitetura e do urbanismo."
+      "resumo": "O encontro nacional de sindicatos de arquitetos e urbanistas, realizado no Rio de Janeiro, centralizou debates sobre a garantia do direito à cidade e à moradia digna."
+    },
+    {
+      "cat": "eventos",
+      "titulo": "CASACOR apresenta tema de 2027 e propõe reflexão sobre o futuro da arquitetura",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcEI0SkQ5WnhabnFENGRGZmM4YkZBMV9NNy1BeWJ0OENFWjcxeC1pSFZEVnhaN29rUFcyT3VrRDFhdkJPQUlfNVoxNThiaS1aUjNod1N3OUV4ejhXVFA3QzhVLXBSSjZzTm5MOW1NN0JmckUxaGg0TkZFdkgyY2hnX3Z3QWJ3c182OWlnYTdpcEZoYlM1Qnhyd2RWakF5SVpHSWtJOHVuQ1libTRVRWRPMm1GT29wcmZlX0FBZnZrQm1NS25PdHlIZVdCb19fODU5MEpzODhhYllmZ3F6dUHSAewBQVVfeXFMTUdiRE8weE54UzliQ1NkYjJycEhqdlVHakN0aDMxVmlfTGxMMU9kWUc2amVNbkJRT054TkZKRG11VG82cW9seTZRUWUwZmlPSHJxTjlmQ3dUd3E5ZzAycXVvaVZoaXVMS1NtVVJUVlhNLTZLY0ExVi1hQ2xial9fV2xwejlJWXZ1TVVFTHVZTDJxSE9JZ19Sa0pINjE3dTc2UFpTOV9fdlBHT1hHTmwzdlBKQXV2dFJuT1VtcW50Q0lGSUw3eWprN1BETjBxQm9idk5hMXg2S1ExT1lQXzZjZmFha2pZdHBPeFRwQl8?oc=5",
+      "fonte": "Casa e Jardim",
+      "data": "19 nov 2026",
+      "sk": 20261119,
+      "resumo": "A CASACOR revelou a temática oficial de sua temporada de 2027, incentivando o setor a refletir sobre os caminhos e transformações futuras da arquitetura."
     },
     {
       "cat": "tendencias",
@@ -134,16 +143,34 @@
       "fonte": "HojePR",
       "data": "19 nov 2026",
       "sk": 20261119,
-      "resumo": "Uma análise elenca cinco tendências emergentes na arquitetura e na decoração previstas para 2027. As diretrizes trazem inspirações para novas linguagens espaciais e composições residenciais."
+      "resumo": "Uma lista antecipa cinco tendências de arquitetura e decoração que prometem influenciar o desenho de ambientes em 2027."
+    },
+    {
+      "cat": "eventos",
+      "titulo": "CASACOR Paraíba 2026: os ambientes em destaques e tudo sobre a mostra",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX1RObV9SWWhtNWxReXVKTWJBTGZSWGR6OWxxbmo5WlJmRjBselY2ZTZFa0FtQVNRR3pTNVQ2dHd6V0hWeG8tSHZMWEVBZ2xWZTVYb1VqQnB2NGo5WU8wVmtXT1VlMzBYOHBtbDhKeXd0SFZiMWlfNndHTENJSXpSWGY2WUxzRUJvM1BtWXotNGpCQW9May1GRmVNaC1rSG5IZ3JYclNPQzBEN081UjZRcU1OeDk4dGpSUlY5T1NDYTI5dHc3Q2xkVlNRLWFRdng50gHfAUFVX3lxTE5NSUp6SElPb2d4TzJERjN3Nk44VTBBbFZmYTVjOTRBUHNpLTdaZlFKbkRua3dUZmgyTk9aUXlfODVsZ2xqLWVzLVhGcnFNc1FzMUJwT3hCU0lBSnhvaHZUVTVNd3NfX2M0RmFkNW9zWnhwMlZxNDFJWVhyNVh4QTBEWUF0QWxhMVdpRUVHRDNhSnZueldYRUpQbFhiNXNiYm0wNFVVb0NKZVhJSENGLWUybkJxR2VORnRyeFRsUDhyS1lUYVJGbVVqNWV0am5kMmgxay1kUkdSZGU2QkN2b2s?oc=5",
+      "fonte": "Casa e Jardim",
+      "data": "18 nov 2026",
+      "sk": 20261118,
+      "resumo": "A matéria detalha os principais ambientes e projetos que marcaram a realização da CASACOR Paraíba 2026."
     },
     {
       "cat": "eventos",
       "titulo": "CASACOR Minas anuncia Edifício Credireal como sede da mostra em 2027 e reforça movimento de valorização do Centro de Belo Horizonte",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZVFXajAycC1sTG1IbGo0bWppaEI4dllSN2M3NzFIMGpMczJSYTJrdDV6dkx1RzVSa3NLVDByUmMxRTY4dkU0VXBJR25JRkhObG0xQ1pEWE4yUGt6Zzd0THBBT0Y1aHlKazdjY242d0xMOVI1S2ZtYU9CRWtxaFAwTjY2YmVWQ0sxMWpSUDRtZmt5eFdxdm84amVIR1dtU2NFOTRESS1SUEVnbENlMFpYX1FQNkJFYXZOamNONXEtMkRVYm5FblM3WElxMnZfZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcGdKQURRQi0zNU1zMTdBdkFOeDAwbVFIVEpzbFlOTDc1VXFLa0FmR3Y1UG4zU2VNU0wzazJpdW1tcl9sdTVPa0NCQlp6TVFOTXVZaTVYY1VMSk1lWGNJdmI0MzVUZVFxSzhQajhTVmgxWUV6czRQRmVTNjdzNTFEMmlNVEpubzFYSDF1WGpVUDhicmtyeWhkZFZZcVRrTS1jLUFOS3FSaU55SXJ5aTRBckJyRHNZSVIzX0JUR0I1a1JVQWNZNHF0OUM1bDBydw?oc=5",
       "fonte": "Casa Cor",
       "data": "16 nov 2026",
       "sk": 20261116,
-      "resumo": "A CASACOR Minas anunciou a escolha do histórico Edifício Credireal para sediar a mostra de 2027. A iniciativa integra os esforços de ocupação e valorização patrimonial da região central de Belo Horizonte."
+      "resumo": "A CASACOR Minas definiu o Edifício Credireal como sua sede em 2027, alinhando o evento ao movimento de revitalização e valorização do Centro de Belo Horizonte."
+    },
+    {
+      "cat": "premios",
+      "titulo": "ALICE FERRAZ | Quem é o arquiteto por trás do Edifício do Ano da ‘Architectural Record’? Brasileiro Gustavo Utrabo conta o que fez do Arquipeo um bom concorrente ao prêmio de uma das principais publicações sobre arquitetura do mundo. Leia a coluna c",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XT1dvUTFMbC1jdzBvRjFPWHpGRXg5VUlVOVEtT0pvZ09uVi02cmFxTFN1Qnl0MExMMXowakk2dmdsR3VIQWNxX2FkSGVuR1U5TUE?oc=5",
+      "fonte": "Instagram",
+      "data": "15 nov 2026",
+      "sk": 20261115,
+      "resumo": "O arquiteto brasileiro Gustavo Utrabo abordou os fatores que levaram o projeto Arquipélago a disputar a honraria de Edifício do Ano da revista Architectural Record."
     },
     {
       "cat": "tendencias",
@@ -152,34 +179,7 @@
       "fonte": "ELLE Brasil",
       "data": "15 nov 2026",
       "sk": 20261115,
-      "resumo": "Uma matéria aponta as principais diretrizes decorativas que devem ganhar força no mercado em 2027. O conteúdo destaca novas linguagens visuais e propostas de ambientação."
-    },
-    {
-      "cat": "eventos",
-      "titulo": "ICP: Congresso em BH reúne especialistas para debater governança criminal e segurança",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV3pJQmVENFZ6ZnRKZGRUSnNGdG9oamJGUW1FbEdJbWhhLU56TTUtLXVkV01sYl9xRVlDWE5LaG1LaWsxUFFjTTkyNlJyM1lFanZwdUNLdmExRnZxQXg2UWFJcElGRU5WUzRCdTJSRXVOajJGcnRyZ2oxZXg5ckdia2V2bXNOZzJRSXg3d0dOTndEc0xFdEp1YQ?oc=5",
-      "fonte": "Moon BH",
-      "data": "13 nov 2026",
-      "sk": 20261113,
-      "resumo": "Especialistas reuniram-se em Belo Horizonte durante congresso do Instituto de Ciências Penais para discutir segurança pública e governança criminal. O encontro teve como foco debater estratégias e desafios no combate ao crime."
-    },
-    {
-      "cat": "eventos",
-      "titulo": "Professora da Atitus apresenta pesquisa no 19º Congresso da IUMS",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc252RlJ5b2s3cGs0Yk9MY003X3hhTVAyWGxQb2Q2cUVBZ1FaM2V3czEtUkNmN2xYN2lMdTg5a0F6NnQ3b3hsRDE2UjRkVTNxLWRoQUF2LTdGRU9Bb3JUOS1qNU1iQ1FBek55SjNSd0NQUzIzZnpxaS1HWkJWVmEtZ3ZmSjdkTlFtc2ZoZzI1Tm1wV1Vybl9KaWRBam1qN3FDekdGZ1FR?oc=5",
-      "fonte": "Universidade Atitus",
-      "data": "12 nov 2026",
-      "sk": 20261112,
-      "resumo": "Uma docente da Universidade Atitus expôs sua pesquisa acadêmica durante a 19ª edição do Congresso da União Internacional de Sociedades Microbiológicas (IUMS). A participação levou a produção científica da instituição a um fórum internacional."
-    },
-    {
-      "cat": "eventos",
-      "titulo": "Última semana da CASACOR Rio: Special Sale tem peças dos ambientes com até 50% de desconto",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGxjUm5PNzVNN29Jai1oU0tYelRNdHpPSGFuckREVmNnNXZSdzNLeWdwQlRqWk5NZ1VHLVhpTHJhcHBxa0lvRkZZUDJkMm8tZ00tSU1rU2NVRUVsekpLa2ZoeDZJRmVZNDFoRzNGOGJvQ3VZdlprR1ZLVFJYNVc3VldaQUJVUXo0dXp0VGhfdXJkd1M0?oc=5",
-      "fonte": "Casa Cor",
-      "data": "4 nov 2026",
-      "sk": 20261104,
-      "resumo": "Em sua reta final, a CASACOR Rio realiza a tradicional Special Sale com itens expostos à venda com até 50% de desconto. A ação permite que o público adquira mobiliários e peças de decoração exibidos nos ambientes da mostra."
+      "resumo": "A reportagem reúne as principais tendências de decoração apontadas para ganhar destaque no design de interiores em 2027."
     }
   ]
 }
