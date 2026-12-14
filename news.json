@@ -1,14 +1,14 @@
 {
-  "updatedLabel": "12 de dezembro de 2026",
+  "updatedLabel": "13 de dezembro de 2026",
   "items": [
     {
       "cat": "profissao",
-      "titulo": "Os desafios de consolidar uma profissão essencial ao desenvolvimento do Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkJESDR5RkUtZEs3Q29JRHVzZmp6anJ0RWhTNHhpeW5KVEo1YmFwaS1CMnYyb2JIaW5acVdjelJ2ZW9IOXhPakRJNThKZnpNLXlGMUJDZGczeFlkZG9vWTlfeDlDTWFPLVJyd3RYSFM4eUpJX3Q2R1EzMnFxeTBtU3VFLWlJUmdtYmpNSzFLUldOUU9lclllb3ZhN2M4MzM5MHc?oc=5",
-      "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
-      "data": "11 dez 2026",
-      "sk": 20261211,
-      "resumo": "O Conselho de Arquitetura e Urbanismo do Brasil discute os desafios para valorizar a atuação profissional e consolidar seu papel no avanço do país."
+      "titulo": "Arquitetura é nuclear para o Estado e pede Carreira Típica",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYlZObHZmTS1TRGhrUUhLbjNSMlZ3eUlmWFF5MUoxb0QtTmw5WlZ3a1I5bFpWMjRJal9LM0hfTE92SElUMFBwdUtYek4wX1NYdWRab3JYeEVISlp4a2NPTTNGd2RLNGNRc1FmZ09GR3FLUXVOb29nbG5FSUFpNkI1TlREazE?oc=5",
+      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
+      "data": "12 dez 2026",
+      "sk": 20261212,
+      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas defende que a profissão desempenha um papel essencial na estrutura do Estado, reivindicando seu enquadramento como Carreira Típica."
     },
     {
       "cat": "profissao",
@@ -17,25 +17,7 @@
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "11 dez 2026",
       "sk": 20261211,
-      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas ressalta que a ausência de participação popular no planejamento urbano contribui para a continuidade das desigualdades nas cidades."
-    },
-    {
-      "cat": "eventos",
-      "titulo": "Pavilhão do Brasil na Bienal de Arquitetura de Veneza anuncia curadores",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUGNSWHJkeTFCeHdxa0VJRW5OX2NMM2FZRVA0QTBZdnppbm9TbXRpWm5UT1JtYko3Q3JkcEdhZEh3eEtSN2paNGNsaFhlcU1FeGRfWkJRNjJWUlNvN0I2N2FYejFkVU1fZzh0TFdQYjN6ZnZvMDgxSjdiSXNRQUo1R3B5eHF4YkpvdnhwMXFHRWlXazE1UWRyWlM4UzVuT2ZWbGFkczc1TDNvUjR5ME9RYzJNUk5OTURDZ1l6MjhjRQ?oc=5",
-      "fonte": "Diario de Cuiabá",
-      "data": "11 dez 2026",
-      "sk": 20261211,
-      "resumo": "A representação brasileira na Bienal de Arquitetura de Veneza divulgou os nomes dos curadores selecionados para o pavilhão do país."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "Políticas públicas habitacionais devem focar em moradias existentes",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelVwWkFETXR5bGwzNERhNWFTaXh5dUg3U2ZIN0lER3Q4VEtkeTM2TXI1U0djSUhnR3JicDZFdVVHX2RfUGNhUjdJVDVXMlhBTWVLSlhBMDJhamVmOENzOUo3bWh5T0RCcHF0VjlJZkFYQlFzT3VlSnN0cHZpUEdMM0xzTi10N2ZFVlNuOHZROUE?oc=5",
-      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
-      "data": "10 dez 2026",
-      "sk": 20261210,
-      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas defende que as políticas públicas habitacionais direcionem sua atenção para o parque de moradias já construídas."
+      "resumo": "Segundo posicionamento da Federação Nacional dos Arquitetos e Urbanistas, a falta de engajamento popular na gestão urbana perpetua as desigualdades nas cidades."
     },
     {
       "cat": "profissao",
@@ -44,7 +26,16 @@
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "10 dez 2026",
       "sk": 20261210,
-      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas pontua que a Assistência Técnica em habitação deve ser conduzida como um processo contínuo, e não apenas como um projeto isolado."
+      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas enfatiza que a assistência técnica deve ser compreendida como um processo contínuo e não apenas restrita ao desenvolvimento de projetos."
+    },
+    {
+      "cat": "eventos",
+      "titulo": "Pavilhão do Brasil na Bienal de Arquitetura de Veneza anuncia curadores",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc2tEWXA0dEtsODhackgwX3NCTXJsaVZvME51WTEydlhQaFdhWXl2Y2l3VWNGeE1JY2pMY0dMVm5TX3JtQkpKT050QUtOQWJnLXFyanpiWHdYN2dacktNU2ktekY2dGZtd3R4VG1XMnE3QXpnSDRWUFg2TUthTE1Qa1AwNllBdVFsNmJjVDdsOU9Zb3RMeDh2QVVad2NSVi1WYUlrSXJ1WVpudHFVcEFWRlpCNHhZSVVMalZvclA5c1pSY28?oc=5",
+      "fonte": "Folha de S.Paulo",
+      "data": "10 dez 2026",
+      "sk": 20261210,
+      "resumo": "O Pavilhão do Brasil na Bienal de Arquitetura de Veneza anunciou os nomes dos profissionais que ficarão responsáveis pela curadoria de seu espaço no evento."
     },
     {
       "cat": "eventos",
@@ -53,7 +44,16 @@
       "fonte": "Casa Cor",
       "data": "10 dez 2026",
       "sk": 20261210,
-      "resumo": "A CASACOR apresenta preparativos e diretrizes para a realização de sua mostra em Ribeirão Preto no ano de 2026."
+      "resumo": "A CASACOR apresenta preparativos e informações voltados para a realização de sua mostra em Ribeirão Preto no ano de 2026."
+    },
+    {
+      "cat": "tendencias",
+      "titulo": "Adeus às cinco tendências de decoração que designers veem saindo de moda em 2027",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFZqX1g1dE8wdVIzTHBXbVY1N3lwYlNLNmwyd2xsQWNvLXJSWjl4QVJtcl9MTW13WFV1c29LcGxBaVJCM29JV25ZOGNHRkI1ZzJJRTctYUhXQ1VaTW5fRElaUkZnWlV5TU9VVXM0dV9hMVNSeXM2eEJxaHViTHhUd0RtUWxMd1phVlBtaTNWbU55SXZ1cWpGOU9qbUZ3Y0xwX21qZ1lBbnh5NXhNMV9xWDdiUFdyRVU?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "data": "10 dez 2026",
+      "sk": 20261210,
+      "resumo": "Profissionais de design apontam cinco tendências decorativas que devem perder espaço e sair de evidência no decorrer de 2027."
     },
     {
       "cat": "tendencias",
@@ -62,7 +62,7 @@
       "fonte": "Portobello Archtrends",
       "data": "9 dez 2026",
       "sk": 20261209,
-      "resumo": "A publicação reúne uma seleção de vinte tendências apontadas para os setores de arquitetura e decoração com foco no ano de 2027."
+      "resumo": "Uma seleção reúne vinte tendências promissoras para os setores de arquitetura e decoração previstas para o ano de 2027."
     },
     {
       "cat": "tendencias",
@@ -71,16 +71,16 @@
       "fonte": "Capgemini",
       "data": "9 dez 2026",
       "sk": 20261209,
-      "resumo": "A consultoria Capgemini analisa as principais movimentações e tendências tecnológicas previstas para 2027."
+      "resumo": "A Capgemini apresentou seu relatório sobre as principais tendências tecnológicas mapeadas para o cenário de 2027."
     },
     {
-      "cat": "premios",
+      "cat": "profissao",
       "titulo": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWElsbDhBcUFxQUNDeVdfcXM0bl82NW8xOEJTWGd0ZVl4ZWlQWTdjdlFBaXVRWUd1V0ctNWhrZlJrdTYxM2ZMOUc2MmxwV29Dd0pHSEtEMS1HaWJuRjJYZjlqX0sxM2lyUXNYVzJJZ29aN241ZF83Z1Z1TDE2R3ZSQXdiV2l6SDhmUlplUWJYZXNqY1EwSzRqTVE3emdzODMxVGJ4RVRXa19XM1lMMURyX2FoRF9RazNnSnlVOExnQQ?oc=5",
       "fonte": "Agência Brasil",
       "data": "8 dez 2026",
       "sk": 20261208,
-      "resumo": "A Agência Brasil conquistou a primeira colocação no Prêmio CAU/DF de Jornalismo, promovido pelo Conselho de Arquitetura e Urbanismo do Distrito Federal."
+      "resumo": "A Agência Brasil conquistou a primeira colocação no Prêmio CAU/DF de Jornalismo."
     },
     {
       "cat": "premios",
@@ -89,7 +89,7 @@
       "fonte": "CicloVivo",
       "data": "4 dez 2026",
       "sk": 20261204,
-      "resumo": "Profissionais brasileiros foram laureados em uma premiação internacional voltada ao reconhecimento da produção arquitetônica."
+      "resumo": "Profissionais brasileiros foram contemplados com uma premiação internacional no campo da arquitetura."
     },
     {
       "cat": "premios",
@@ -98,7 +98,7 @@
       "fonte": "G1",
       "data": "2 dez 2026",
       "sk": 20261202,
-      "resumo": "Um escritório de arquitetura de Brasília foi premiado internacionalmente na categoria 'Firma do Ano' em razão de suas realizações e projetos."
+      "resumo": "Um escritório de arquitetura localizado em Brasília foi laureado com o título internacional de 'Firma do Ano', com destaque para o seu portfólio de obras."
     },
     {
       "cat": "eventos",
@@ -107,7 +107,7 @@
       "fonte": "Estadão",
       "data": "1 dez 2026",
       "sk": 20261201,
-      "resumo": "A publicação reúne a cobertura jornalística geral disponibilizada pelo Estadão."
+      "resumo": "A seção reúne a cobertura jornalística geral e os conteúdos veiculados pelo jornal Estadão."
     },
     {
       "cat": "eventos",
@@ -116,16 +116,16 @@
       "fonte": "Midiamax",
       "data": "1 dez 2026",
       "sk": 20261201,
-      "resumo": "A reportagem aborda como projetos e soluções da arquitetura brasileira têm sido empregados para readequar cidades e residências diante de enchentes extremas."
+      "resumo": "A reportagem aborda como profissionais da arquitetura no Brasil estão reformulando moradias e áreas urbanas para lidar com as consequências de inundações severas."
     },
     {
       "cat": "profissao",
-      "titulo": "CAU/BR lança livro sobre arquitetura penal e firma acordos de cooperação no dia 27/11",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVjlfRy05OGw2bi14c1FoM2hHMTNQUE14V3pQc1VsOGJwVlphNnAyMXd1WW9iVTdXTjB4MW9XcWR4aEs0UE9OVnpPb3h1a2xpQm9DSnlEZlNDVjJVbzRVeWdqOGpDVkptSC1rU1dOWjlZbnpKdVU5bGduOWlBUmpqSlcyTWFaY2VUWnpFQlc0bDNSS0ZoQ0tPd2xjUERJdGJON1k1cW9EOFFhU2c?oc=5",
-      "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
-      "data": "27 nov 2026",
-      "sk": 20261127,
-      "resumo": "O Conselho de Arquitetura e Urbanismo do Brasil programou para o dia 27 de novembro a assinatura de acordos de cooperação e o lançamento de publicação sobre arquitetura penal."
+      "titulo": "CAU/RS aprova medidas de apoio à reconstrução de Tupanciretã",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMlhDRzJpQmlqQUVXQnJlOVFEVXdkWjBqY2pWdk5obEN2SHhXMWxpUlBndmFvdTFROEw3WjFhQkRXQUNSUlc2MXNFWXdzUG54dlNYWVp4S0plTmZfUFNGbGRlbnNuUzFlcndybmhVZXNwd2dqZHJzQkVvNUdVWlRISVRhQ3BweFN5c2ZFSk05OEswNWtsb05jc3JDNlcwNU5ILW1CUmplWHE?oc=5",
+      "fonte": "Sul 21",
+      "data": "29 nov 2026",
+      "sk": 20261129,
+      "resumo": "O CAU/RS aprovou um conjunto de ações com o objetivo de auxiliar os esforços de reconstrução no município de Tupanciretã."
     },
     {
       "cat": "premios",
@@ -134,7 +134,7 @@
       "fonte": "ES Brasil",
       "data": "27 nov 2026",
       "sk": 20261127,
-      "resumo": "Um projeto residencial desenvolvido no Espírito Santo recebeu uma premiação de arquitetura de alcance internacional."
+      "resumo": "Um projeto residencial localizado no Espírito Santo foi consagrado vencedor em uma premiação internacional de arquitetura."
     },
     {
       "cat": "tendencias",
@@ -143,7 +143,7 @@
       "fonte": "Casa Cor",
       "data": "26 nov 2026",
       "sk": 20261126,
-      "resumo": "A CASACOR Paraíba 2026 destaca seis apostas de decoração para interiores, evidenciando o uso de madeira escura e da cor marsala."
+      "resumo": "A CASACOR Paraíba 2026 destaca seis tendências de decoração para a temporada, incluindo o uso de madeira escura e a tonalidade marsala."
     },
     {
       "cat": "premios",
@@ -152,16 +152,16 @@
       "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
       "data": "24 nov 2026",
       "sk": 20261124,
-      "resumo": "O Conselho de Arquitetura e Urbanismo de Alagoas atingiu a marca histórica de 33 projetos inscritos no Prêmio Zélia Maia Nobre 2026."
+      "resumo": "O CAU/AL registrou um recorde histórico de participação ao atingir 33 projetos inscritos no Prêmio Zélia Maia Nobre 2026."
     },
     {
-      "cat": "eventos",
-      "titulo": "CASACOR apresenta tema de 2027 e propõe reflexão sobre o futuro da arquitetura",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcEI0SkQ5WnhabnFENGRGZmM4YkZBMV9NNy1BeWJ0OENFWjcxeC1pSFZEVnhaN29rUFcyT3VrRDFhdkJPQUlfNVoxNThiaS1aUjNod1N3OUV4ejhXVFA3QzhVLXBSSjZzTm5MOW1NN0JmckUxaGg0TkZFdkgyY2hnX3Z3QWJ3c182OWlnYTdpcEZoYlM1Qnhyd2RWakF5SVpHSWtJOHVuQ1libTRVRWRPMm1GT29wcmZlX0FBZnZrQm1NS25PdHlIZVdCb19fODU5MEpzODhhYllmZ3F6dUHSAewBQVVfeXFMTUdiRE8weE54UzliQ1NkYjJycEhqdlVHakN0aDMxVmlfTGxMMU9kWUc2amVNbkJRT054TkZKRG11VG82cW9seTZRUWUwZmlPSHJxTjlmQ3dUd3E5ZzAycXVvaVZoaXVMS1NtVVJUVlhNLTZLY0ExVi1hQ2xial9fV2xwejlJWXZ1TVVFTHVZTDJxSE9JZ19Sa0pINjE3dTc2UFpTOV9fdlBHT1hHTmwzdlBKQXV2dFJuT1VtcW50Q0lGSUw3eWprN1BETjBxQm9idk5hMXg2S1ExT1lQXzZjZmFha2pZdHBPeFRwQl8?oc=5",
-      "fonte": "Casa e Jardim",
+      "cat": "premios",
+      "titulo": "Gustavo Utrabo vence o Record Awards 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSURvTlVHSTdRU3RwUUtBdVk2SWVkX1RJRko3MUlkWnZKOHVBSjVSRFByaE8yWHB6NVNPOTVBV3FCNC10OUhTRXlaZy1PNUUtakJBVVdVYXZMTmZYNWpRa3NXWFF2MHB5d2ZnWDNwZGRfWlZjU0Y2S252MDNBQnNJSzREb21aMExu?oc=5",
+      "fonte": "Revista PROJETO",
       "data": "19 nov 2026",
       "sk": 20261119,
-      "resumo": "A CASACOR anunciou a temática oficial de sua edição de 2027, estimulando reflexões a respeito dos rumos futuros da arquitetura."
+      "resumo": "O arquiteto Gustavo Utrabo foi anunciado como o vencedor da edição de 2026 do Record Awards."
     },
     {
       "cat": "tendencias",
@@ -170,16 +170,16 @@
       "fonte": "HojePR",
       "data": "19 nov 2026",
       "sk": 20261119,
-      "resumo": "O conteúdo lista cinco tendências para os segmentos de arquitetura e design de interiores previstas para o ano de 2027."
+      "resumo": "O veículo destaca cinco apostas e tendências que devem influenciar os segmentos de arquitetura e decoração em 2027."
     },
     {
-      "cat": "tendencias",
-      "titulo": "Estas são as tendências de decoração que ganharão força em 2027",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HU3ROUzd6UXNyNW9YNVVXbEhidUVpZlQySWtCaVVJalpfVlBCcl9fSEg3NmhidlZ2ZzBsV0pTUGtSd0owUkR3cmpnQUdId3d4N3BDREdRb1p0TnVYZEYwTFllelk2RzE3MnYwVFk3UkQ?oc=5",
-      "fonte": "ELLE Brasil",
-      "data": "15 nov 2026",
-      "sk": 20261115,
-      "resumo": "A publicação apresenta as tendências de decoração que devem orientar o setor e ganhar destaque em 2027."
+      "cat": "eventos",
+      "titulo": "CASACOR Paraíba 2026: os ambientes em destaques e tudo sobre a mostra",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX1RObV9SWWhtNWxReXVKTWJBTGZSWGR6OWxxbmo5WlJmRjBselY2ZTZFa0FtQVNRR3pTNVQ2dHd6V0hWeG8tSHZMWEVBZ2xWZTVYb1VqQnB2NGo5WU8wVmtXT1VlMzBYOHBtbDhKeXd0SFZiMWlfNndHTENJSXpSWGY2WUxzRUJvM1BtWXotNGpCQW9May1GRmVNaC1rSG5IZ3JYclNPQzBEN081UjZRcU1OeDk4dGpSUlY5T1NDYTI5dHc3Q2xkVlNRLWFRdng50gHfAUFVX3lxTE5NSUp6SElPb2d4TzJERjN3Nk44VTBBbFZmYTVjOTRBUHNpLTdaZlFKbkRua3dUZmgyTk9aUXlfODVsZ2xqLWVzLVhGcnFNc1FzMUJwT3hCU0lBSnhvaHZUVTVNd3NfX2M0RmFkNW9zWnhwMlZxNDFJWVhyNVh4QTBEWUF0QWxhMVdpRUVHRDNhSnZueldYRUpQbFhiNXNiYm0wNFVVb0NKZVhJSENGLWUybkJxR2VORnRyeFRsUDhyS1lUYVJGbVVqNWV0am5kMmgxay1kUkdSZGU2QkN2b2s?oc=5",
+      "fonte": "Casa e Jardim",
+      "data": "18 nov 2026",
+      "sk": 20261118,
+      "resumo": "A cobertura apresenta os principais ambientes e as atrações centrais programadas para a mostra CASACOR Paraíba 2026."
     }
   ]
 }
