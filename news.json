@@ -3,21 +3,11 @@
   "items": [
     {
       "cat": "tendencias",
-      "titulo": "Mercado de piscinas acompanha tendências de arquitetura e decoração para 2027 | SEGS Portal Nacional de...",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPand1azhkSmJaeFF3a3FnSlVaSjFJU1JZS0xJQkJ4V0hqOVhTOFU4YUoyU0tjbzkxR3BFNE9zRDRFWUpfUzdhOGt0dHA5dmNOUmpHQXV4R0hXZ2lKTHFBUmtRa09ZSGJYZUQ3WmxKZFpaTlV2MGplX3hWRk5PN3RZc1JEbDM2TDVpYkZteFRodG9Jb2owcEk1UXhrclNGZk9DNDktZkNCcHdRdXNnR1I1U2F2aGszUdIBuwFBVV95cUxQblZTRTFHekoycFVPYy0xUXg5Y3hvaVAxcTZYQU53TEpxUTRTTy0tVzF1bUNuWThNcXBOQWEydXV4QjFlTl9TYmhPeE5vNkdVSlBySGl5eVNWd212NTJ1RlZscmpwYnlpWFJnMDFNUXVqYm9KOGFHN0RqMnVWX2QzWHNyQU81b2cwUV9YNUgtTzY1elhXV0hSR1RYRlE1SXYzRzBRbGY0QkFtb0ljUFJKVFNxM0ItU0h2Um5Z?oc=5",
-      "fonte": "SEGS Portal Nacional",
-      "data": "15 dez 2026",
-      "sk": 20261215,
-      "resumo": "O mercado de piscinas vem se integrando às principais novidades e referências de arquitetura e design de interiores para 2027."
-    },
-    {
-      "cat": "tendencias",
       "titulo": "Vai reformar? Estas são as principais tendências da CASACOR 2026 para apostar",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUUZKVnRWQ1VMSkJfRFp4SlBPNlhId3ByejM5YWFzUThHNjZQc2h1WDZWQlc3d2oxWDJCU1VnWjFWT1BabzVuU1hWVnpFNHZBNzdqd1ZlTkZfS2NjT3Y0QVVDdWRvMnA1cEtnMmtXdW1ZTHFza1lpazlLYzhzc0JwNW9KT0g2ZTFMbF9uSXZyUU5JQQ?oc=5",
       "fonte": "Casa Cor",
       "data": "15 dez 2026",
-      "sk": 20261215,
-      "resumo": "A edição de 2026 da CASACOR destaca soluções e referências de projeto indicadas para quem pretende reformar imóveis."
+      "sk": 20261215
     },
     {
       "cat": "tendencias",
@@ -25,44 +15,7 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWRsdDBLX05GaG9ZVlhuQzdGQ280QlMwelVNbGhHMG1ORktGUGc0a2prRHNYZ05DZXhmX2VaMko0V1BkRVNVRWduak9iZU9lMkwybHpYQXRaMGxYNnhZME9ZdFNMb1cxT0lLay16V3l6S1FXQ3A3V1lwZ3V4YkZWRHl2VlRpRDRwS0HSAZgBQVVfeXFMTzdoZDZGWnVHdjBCNU1LNUJBWHU4cFM4RHVKME5pd0dZOGdvQjdtaEJXUkY1azUxd1FWX1I5em5nT29sZUxwUktVOE1qT0U0dXJUblR5Z2hWU3dLQjJwX05aWTQxNnJaS0JBZnVBTXF3eW1leTBnQnIzNGVMWDlmdnpfcmlwcHljRnlKNFhTVHpuOFZUTG5NeFQ?oc=5",
       "fonte": "Casa Vogue",
       "data": "14 dez 2026",
-      "sk": 20261214,
-      "resumo": "A seleção Casa Vogue 50 lista os nomes mais relevantes da arquitetura, do design de interiores e do paisagismo brasileiro em 2027."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "Arquitetura é nuclear para o Estado e pede Carreira Típica",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYlZObHZmTS1TRGhrUUhLbjNSMlZ3eUlmWFF5MUoxb0QtTmw5WlZ3a1I5bFpWMjRJal9LM0hfTE92SElUMFBwdUtYek4wX1NYdWRab3JYeEVISlp4a2NPTTNGd2RLNGNRc1FmZ09GR3FLUXVOb29nbG5FSUFpNkI1TlREazE?oc=5",
-      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
-      "data": "12 dez 2026",
-      "sk": 20261212,
-      "resumo": "Defende-se que a arquitetura desempenha papel nuclear para as funções públicas, sustentando a criação de uma carreira típica de Estado para a categoria."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "Sem participação popular, a cidade continua reproduzindo desigualdades",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZk9NTEFiTjlPYmhCN25jV0QyRGdlX0JvSzlfWGFvbWtXSzV5VkR3ajFqWlNWeFNCUFdXcmhZTTFlNDNkY3NNZTMtQU1kd1ZCNUYzZ3RwNDBGYXMybmE2NlU1cm9mTWUtenRGaVZfZHRRV2RkTGJWZ2FuYXpEUHJmV1FwaHl1aENNY295cVZta1R1czg?oc=5",
-      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
-      "data": "11 dez 2026",
-      "sk": 20261211,
-      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas aponta que a ausência de envolvimento da população nas decisões urbanas mantém o ciclo de desigualdades nas cidades."
-    },
-    {
-      "cat": "premios",
-      "titulo": "Casa de barro dos anos 1980 é reformada com poucos recursos e ganha prêmio internacional",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2diZmtJMDBUOVhDSUc1eUtGN2sxbFB2azdFc0laNGt6ZHEwV0Jza1JyTk5jcDhjdEJZV0NsNkRKWlhhalJfcEJDOFlNcGNTTDVGako1ZE9oQW1BMENXSDNwTEFSd1NBUTVMLVBlTTMzOUxSVWV4cmd4cU9pa2RmVDdMeDY4dXROczc4MXdUeGE5MEx4VEFGNVl2eUFpT1ctakRnY2IweUlnbDQxQnlNNjVBRWZkUVBXejJ1UWxRcWNUQnZ0SUk1enNLdw?oc=5",
-      "fonte": "Midiamax",
-      "data": "11 dez 2026",
-      "sk": 20261211,
-      "resumo": "Uma casa de barro erguida nos anos 1980 foi contemplada com um prêmio internacional após passar por uma reforma econômica."
-    },
-    {
-      "cat": "eventos",
-      "titulo": "Pavilhão do Brasil na Bienal de Arquitetura de Veneza anuncia curadores",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUGNSWHJkeTFCeHdxa0VJRW5OX2NMM2FZRVA0QTBZdnppbm9TbXRpWm5UT1JtYko3Q3JkcEdhZEh3eEtSN2paNGNsaFhlcU1FeGRfWkJRNjJWUlNvN0I2N2FYejFkVU1fZzh0TFdQYjN6ZnZvMDgxSjdiSXNRQUo1R3B5eHF4YkpvdnhwMXFHRWlXazE1UWRyWlM4UzVuT2ZWbGFkczc1TDNvUjR5ME9RYzJNUk5OTURDZ1l6MjhjRQ?oc=5",
-      "fonte": "Diario de Cuiabá",
-      "data": "11 dez 2026",
-      "sk": 20261211,
-      "resumo": "Foram anunciados os profissionais responsáveis pela curadoria da representação brasileira na Bienal de Arquitetura de Veneza."
+      "sk": 20261214
     },
     {
       "cat": "eventos",
@@ -70,8 +23,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CclNkSDdWdnlKcmgtd1BKMDZKU3BRcVFHa2Ftc0lDMnZMcXVVTnpkNnFKSEJsNXlKYnI2TGI2UmpQMFJPcHZqU1kxZXM1b2UzNzZxeURkSlptaU9wR2o0?oc=5",
       "fonte": "Casa Cor",
       "data": "10 dez 2026",
-      "sk": 20261210,
-      "resumo": "A CASACOR apresenta informações e preparativos voltados à realização da sua edição de 2026 em Ribeirão Preto."
+      "sk": 20261210
     },
     {
       "cat": "tendencias",
@@ -79,35 +31,7 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdVpicHBOV2xqVE9LX3hBaFo5cXJOTjhLVjNFSWktZVpnNlN0cFJobWZMeHpxNzNhRHFzbnFIdlI4ZHhVOTh3THRSdlJLRmh0NUx3NVU5M1VRRENhWXpSYThIQ2dySjhoOWZ0OGVmR1g5TG1GRFI5eE5lSTQ4R2daRTVR0gGHAUFVX3lxTFBXNmhRVU11MVg4RFkxT2R5VWUwQlY0SGNRVGhxU2p0Z2tuSGVnX3FlYWduSG9ibTRrQVprUmQwR24xUGltRUhLSDYyck5LSjk1Yi03Q0luNHBXb2R1OEdEMWRRYVNxbWFlNFBpUGpKbnFWUDNHUGExRndqSWF5ekpWck1TN3paSQ?oc=5",
       "fonte": "Portobello Archtrends",
       "data": "9 dez 2026",
-      "sk": 20261209,
-      "resumo": "Um compilado reúne vinte das principais diretrizes de projeto e decoração projetadas para o ano de 2027."
-    },
-    {
-      "cat": "premios",
-      "titulo": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWElsbDhBcUFxQUNDeVdfcXM0bl82NW8xOEJTWGd0ZVl4ZWlQWTdjdlFBaXVRWUd1V0ctNWhrZlJrdTYxM2ZMOUc2MmxwV29Dd0pHSEtEMS1HaWJuRjJYZjlqX0sxM2lyUXNYVzJJZ29aN241ZF83Z1Z1TDE2R3ZSQXdiV2l6SDhmUlplUWJYZXNqY1EwSzRqTVE3emdzODMxVGJ4RVRXa19XM1lMMURyX2FoRF9RazNnSnlVOExnQQ?oc=5",
-      "fonte": "Agência Brasil",
-      "data": "8 dez 2026",
-      "sk": 20261208,
-      "resumo": "A Agência Brasil alcançou a primeira colocação na edição do Prêmio de Jornalismo promovido pelo CAU/DF."
-    },
-    {
-      "cat": "premios",
-      "titulo": "Brasileiros conquistam prêmio internacional de arquitetura",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFE5Y1N0R2E4WUpBTWtJVEZvS1RNM19URDRRY3B3b1lPVkFiYjFWcHJ4ekMxREk2ZmtMd2tFNzhvanppV3pXVXltQjg0TFBHb2xoQ2o4bnI4UHN2ZHpQWWNYTzZYdW5vRVltbnVoU3FfamlSXy1LNVVWVTlqcFJtdEtiZkozNzluQTJYTTdvUTdlMmkta0s2UUdOZk10clNkdG53ZHNfMNIBrAFBVV95cUxNcTAza0F3UFBMMDZreGdUdFdYSTZON3pYNDA1d3ViWDllWkNtMmh2dUxET2VZZ18wQnlhZkF2WWNNeDJQMkRpRkxlQm1JZmtTZlpGWVRuaElBQVdSVHNQOWN2ZzVwQ2FfLW1qWk1ZbEo5MGFVZ3dZdGxBVlpEVVdtbkF1N1NJQXI2TGs5ZmUyZ0JPZXZ5Tk9wbllQWEdLVXZxUjZxTDBvemJfR0Vl?oc=5",
-      "fonte": "CicloVivo",
-      "data": "4 dez 2026",
-      "sk": 20261204,
-      "resumo": "Profissionais brasileiros do setor de arquitetura foram agraciados em uma premiação internacional."
-    },
-    {
-      "cat": "premios",
-      "titulo": "Escritório de arquitetura de Brasília vence prêmio internacional de 'Firma do Ano'; veja projetos",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTXVrUVpVT2FEZk0tTnBSTUNuVmZDZ254eGxIV0R4UExhbmptdmFhbHRBcm40ODVvclVvaTF5N2FqbXpCMkg1V1dnUERrU3RmckF6YXJsVDlKNG0zVGlucXUyR1g5UXAza1pWSEtHTDZqRWU2UGtELTdLQWdSY2dlRDNPTDNudFgyWF9jejlGLWxlcUhQMDQxQUFQNUlfSFM4SHp2Nm5CeEZITHFnLUphaXIzeEpCZWxhbTN3V0FrYWF1bjBHR3RfMExEOEZEekIxN0lRQTQzQlJqZHVSVHY4ckdCSjA1OS10RXVCMlM4RnV3UdIBgAJBVV95cUxOTjlFSEJoR3ZqUnBuVldkY2JRQTVwdVhtZGFtWFRhRzdDckF2ME9xUHZmNWoxMm9PbC1wc3plU2pBMG5KR2djb3dBbUVoVkNsbXVzS0p2cWhUeTVHTGQ1bER3ZF9XVEh0bEU0clphemVHRWdQaWtFMDlOUlhCYW11c1F4NzgxUjRhM0VPWkhtQ3ZiWXZzM091M3ZCaVN4VF9hb3RFc0pzX1ZERllabkMxME9BWGk2TnR3MkZrUHIxa2tTdGlYWDlIUTdQc2dEUENoSUpubDZRUkVEdEZ0d0NNV002blg4MXFMM0NuV3E4Z04wMWg5SFFPMGJMNXN0dlN2?oc=5",
-      "fonte": "G1",
-      "data": "2 dez 2026",
-      "sk": 20261202,
-      "resumo": "Um escritório sediado em Brasília recebeu o título internacional de \"Firma do Ano\" em reconhecimento aos seus projetos de arquitetura."
+      "sk": 20261209
     },
     {
       "cat": "eventos",
@@ -115,44 +39,15 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZzN6bjlIa3cyWGQ1YllKZmw4eGpGMERtdlNCcU9vN3ptTzdLRnViRHdrckRySjJBVjRZMlBickxqeWNxREEycmdyYnBJQWNmQXpybXZjVi1YbXhYT2s5YUtkckRQS2NZcGx1N2p6UDhSLTc4NWRMOXgyZlZRMUVmcWxqbjJfWHdIeW5hTGVLeUdJcHNwc1Z6eDEzb1R4X0hoVGJBS2xJaXY2ZlE5MThlQjAyUnpPaXREMFR4RWFhcw?oc=5",
       "fonte": "Midiamax",
       "data": "1 dez 2026",
-      "sk": 20261201,
-      "resumo": "A arquitetura brasileira vem buscando respostas projetuais para adaptar habitações e centros urbanos aos desafios causados por inundações severas."
+      "sk": 20261201
     },
     {
-      "cat": "profissao",
-      "titulo": "Brasil vai desenvolver novos padrões de arquitetura prisional para ampliar segurança e eficiência dos presídios",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM3EwWDlSeG5uM0lCaWpHLUFYQ0FTSDR0RktEMHc1ZkQ3OTFSbmJZUGo3M0x5TDdOel8yTjVPQmhrTGVTOXdlSGJlXzZsTWFGNVRDT2JnZXQyX3BDVXVKLTM4MFNJOFJ5a256X3htT2daOGlmczd4ejZaOHFsQU5HUGU3OGpnN1UzTnVTTU5LbzdKMTJTNkctRjh5UHdkczBrSlZJTVB1SnRjX1JHMVdGMy0wNENna09LRF9yZzFzclZ5TTJtUkhxMDZZYV9aVkU2SG9VZnViOUVrWWEwRnl6WHcxeFRTRWotUmxYWldOZ09VSllucE1iUUVzMA?oc=5",
-      "fonte": "www.gov.br",
-      "data": "27 nov 2026",
-      "sk": 20261127,
-      "resumo": "O governo brasileiro estabelecerá novas diretrizes para a arquitetura prisional, visando elevar a segurança e a eficácia operacional das unidades penitenciárias."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "CAU/BR lança livro sobre arquitetura penal e firma acordos de cooperação no dia 27/11",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVjlfRy05OGw2bi14c1FoM2hHMTNQUE14V3pQc1VsOGJwVlphNnAyMXd1WW9iVTdXTjB4MW9XcWR4aEs0UE9OVnpPb3h1a2xpQm9DSnlEZlNDVjJVbzRVeWdqOGpDVkptSC1rU1dOWjlZbnpKdVU5bGduOWlBUmpqSlcyTWFaY2VUWnpFQlc0bDNSS0ZoQ0tPd2xjUERJdGJON1k1cW9EOFFhU2c?oc=5",
-      "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
-      "data": "27 nov 2026",
-      "sk": 20261127,
-      "resumo": "O CAU/BR programou para o dia 27 de novembro a apresentação de um livro voltado à arquitetura prisional, acompanhado da assinatura de termos de cooperação."
-    },
-    {
-      "cat": "premios",
-      "titulo": "Casa capixaba vence prêmio internacional de arquitetura",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwR0t2ZnY1T0xjUS1TSHhDV3YzbUFkTTl5S010Y3M3NXVLRENCX0hqMlR1bHFHRUVCMWFBRDdJaC1hVmRQaUZZSS1hVG90MHBQNDZIeWlma29ENXFTdWRFMTlBeE9hMEFBSGk2djc2N2ExcE9JWS1Gb2xGdEtFTWc?oc=5",
-      "fonte": "ES Brasil",
-      "data": "27 nov 2026",
-      "sk": 20261127,
-      "resumo": "Um projeto residencial localizado no Espírito Santo foi vencedor de uma premiação internacional de arquitetura."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "Direito à cidade e moradia digna pautam encontro nacional de sindicatos de arquitetos e urbanistas no Rio",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHQxbzhMSk5kbVVCc1FVUDlOWWpzdWlVcTduX2NqbnpDQWt4a2hNemJpcFZLN0tNUll4NHhPVFZfaHFBX2dzMnhTMU8wS09nS3FhaHhWY1R2cVo0WTgxWWlFMHhTSjFfMTJmdmpBbXpZRHdaeGlRQ2FuNFFoaVE2ajFnS2NXTl9ud3dPazhYdV9MN2QwMUFEV3VIam9DSFY4RXZMbg?oc=5",
-      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
-      "data": "25 nov 2026",
-      "sk": 20261125,
-      "resumo": "O direito à cidade e a busca por habitação digna foram os temas centrais do encontro de sindicatos de arquitetos e urbanistas realizado no Rio de Janeiro."
+      "cat": "tendencias",
+      "titulo": "Governo de Sergipe - Portal de Serviços de Sergipe",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGdSLUlTVi04Nmp4YS03aXJIeVhxYmN0LUk2c0xmRjhHeXQzNnV5aEk1bVpEY2JJQ3FyR0tVWTdpZ190MEZLMTE2eHR1T202YnJsZVJyS0o4S3NISURYTnZMd3haYnhvaGp2OTVDczBCQW1nLWNnR0FFbzlxOW8wcV93X0M4Y2YtaE9hWGpHNHotZzVudGN0MG41QzN1WDZkSmpSdGlrMlVjcHNaNXdCZE1IckQ5eHF3VWUtWUstNA?oc=5",
+      "fonte": "Portal de Serviços de Sergipe",
+      "data": "26 nov 2026",
+      "sk": 20261126
     },
     {
       "cat": "eventos",
@@ -160,17 +55,7 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN2lpaW51Z192QlpQVEpWTHcybmlfN0xrbkdoNDZ4VnJPdkI3N09IRXJ1cV9oeFlnX01jU2NCSGlXSS13Q2hybl9iS0lueUFJaG1KeVpwaUh3Z1pQR0Z6c09aUU13X0JJc2NHVXBOZW1LS2pqdGxTcUtDZEpxVjdHY05lMl9DQWNxdl9tbVF5VjBBLU5lN1VxaGVvTVpFOS1KWHR4OXQyY2laR0xINXdjeTFkQ2RCZw?oc=5",
       "fonte": "Casa Cor",
       "data": "19 nov 2026",
-      "sk": 20261119,
-      "resumo": "No MASP, a CASACOR divulgou as diretrizes e a temática central de sua edição comemorativa de 40 anos para 2027."
-    },
-    {
-      "cat": "tendencias",
-      "titulo": "Cinco tendências de arquitetura e decoração para 2027",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xdnBIR3B1NHZlLVUxLS1iSEIzMDZXbThEVExRM3RzM2VCb1dabVdiV0gzM1lfVGZGSnk2YVdGcHlGN3Q1SXNzMU16aHhFSFFpNXdfN0tkSzMzc3FhYnAyV2dOamt4Y1BFTk5XVDJMd3JYaWEwaFZhSHZLT2ZmZw?oc=5",
-      "fonte": "HojePR",
-      "data": "19 nov 2026",
-      "sk": 20261119,
-      "resumo": "Foram apontadas cinco das tendências mais relevantes em arquitetura e composição de interiores para o ano de 2027."
+      "sk": 20261119
     },
     {
       "cat": "eventos",
@@ -178,8 +63,23 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX1RObV9SWWhtNWxReXVKTWJBTGZSWGR6OWxxbmo5WlJmRjBselY2ZTZFa0FtQVNRR3pTNVQ2dHd6V0hWeG8tSHZMWEVBZ2xWZTVYb1VqQnB2NGo5WU8wVmtXT1VlMzBYOHBtbDhKeXd0SFZiMWlfNndHTENJSXpSWGY2WUxzRUJvM1BtWXotNGpCQW9May1GRmVNaC1rSG5IZ3JYclNPQzBEN081UjZRcU1OeDk4dGpSUlY5T1NDYTI5dHc3Q2xkVlNRLWFRdng50gHfAUFVX3lxTE5NSUp6SElPb2d4TzJERjN3Nk44VTBBbFZmYTVjOTRBUHNpLTdaZlFKbkRua3dUZmgyTk9aUXlfODVsZ2xqLWVzLVhGcnFNc1FzMUJwT3hCU0lBSnhvaHZUVTVNd3NfX2M0RmFkNW9zWnhwMlZxNDFJWVhyNVh4QTBEWUF0QWxhMVdpRUVHRDNhSnZueldYRUpQbFhiNXNiYm0wNFVVb0NKZVhJSENGLWUybkJxR2VORnRyeFRsUDhyS1lUYVJGbVVqNWV0am5kMmgxay1kUkdSZGU2QkN2b2s?oc=5",
       "fonte": "Casa e Jardim",
       "data": "18 nov 2026",
-      "sk": 20261118,
-      "resumo": "A cobertura da CASACOR Paraíba 2026 reúne os espaços mais expressivos da mostra e traz detalhes sobre a programação do evento."
+      "sk": 20261118
+    },
+    {
+      "cat": "tendencias",
+      "titulo": "Estas são as tendências de decoração que ganharão força em 2027",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HU3ROUzd6UXNyNW9YNVVXbEhidUVpZlQySWtCaVVJalpfVlBCcl9fSEg3NmhidlZ2ZzBsV0pTUGtSd0owUkR3cmpnQUdId3d4N3BDREdRb1p0TnVYZEYwTFllelk2RzE3MnYwVFk3UkQ?oc=5",
+      "fonte": "ELLE Brasil",
+      "data": "15 nov 2026",
+      "sk": 20261115
+    },
+    {
+      "cat": "eventos",
+      "titulo": "ICP: Congresso em BH reúne especialistas para debater governança criminal e segurança",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV3pJQmVENFZ6ZnRKZGRUSnNGdG9oamJGUW1FbEdJbWhhLU56TTUtLXVkV01sYl9xRVlDWE5LaG1LaWsxUFFjTTkyNlJyM1lFanZwdUNLdmExRnZxQXg2UWFJcElGRU5WUzRCdTJSRXVOajJGcnRyZ2oxZXg5ckdia2V2bXNOZzJRSXg3d0dOTndEc0xFdEp1YQ?oc=5",
+      "fonte": "Moon BH",
+      "data": "13 nov 2026",
+      "sk": 20261113
     }
   ]
 }
