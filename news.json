@@ -1,11 +1,43 @@
 {
-  "updatedLabel": "17 de dezembro de 2026",
+  "updatedLabel": "18 de dezembro de 2026",
   "items": [
+    {
+      "cat": "profissao",
+      "titulo": "Noite de premiações, homenagens e mobilização política no Rio de Janeiro",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT19jdlJNaXUwcVE4ZmtJSklmVm9DcHRqSTZhSFZpYy1ac2F6V2o5aC13X3FYV1Q4ZW9qc2pubWpkMG5hRVUxVmczRkhnOHlvUVlhSkp3bzJVem9WRWR1WDR6Z01ETlhSM1VScGhSVVpMSXFIcjJRbm5WZ0FvQmJYckFXWFRONVluYlY2TVZuaVBvZWlGbXc?oc=5",
+      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
+      "data": "18 dez 2026",
+      "sk": 20261218
+    },
+    {
+      "cat": "tendencias",
+      "titulo": "Estas são principais tendências de decoração para 2027",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tVnFwNnk1c3pnWGFzQ19pSmNQVzcwSHpCX3B0SE5zYU1VWWZYMzdUZG9PX2VZaFBmVDFpNzY0Vm5Za0hZZm1ZM25tdHlFMVgzZDctVHFkeXBienRRWmpiT0lOZ2J2RDlTNlpNbkxFY2Y5VjQ?oc=5",
+      "fonte": "ELLE Brasil",
+      "data": "18 dez 2026",
+      "sk": 20261218
+    },
+    {
+      "cat": "premios",
+      "titulo": "CAU/AL revela vencedores do 12º Prêmio Zélia Maia Nobre e empossa conselheiros",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMEEzUVdNTXlrYVl4XzhoSkt3dWNLY2tNbGRpYS1ENERLakNWN2YxOTJYR0tNVXVJbENHeU5NTG9VcWZiWDhCRXBqSHdmTlRRUWJCT2lmWGRnV1E4VFBzUGtncUtHZ0JPZGpFby1qX0JkVlFvYnFOUzNlNEx5Y1R3NnpmcnBQb3hsLV9yY0x6ZGdjR0J0WU45QkZoeFVlblZsU1E?oc=5",
+      "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
+      "data": "17 dez 2026",
+      "sk": 20261217
+    },
     {
       "cat": "tendencias",
       "titulo": "Mercado de piscinas acompanha tendências de arquitetura e decoração para 2027 | SEGS Portal Nacional de...",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPand1azhkSmJaeFF3a3FnSlVaSjFJU1JZS0xJQkJ4V0hqOVhTOFU4YUoyU0tjbzkxR3BFNE9zRDRFWUpfUzdhOGt0dHA5dmNOUmpHQXV4R0hXZ2lKTHFBUmtRa09ZSGJYZUQ3WmxKZFpaTlV2MGplX3hWRk5PN3RZc1JEbDM2TDVpYkZteFRodG9Jb2owcEk1UXhrclNGZk9DNDktZkNCcHdRdXNnR1I1U2F2aGszUdIBuwFBVV95cUxQblZTRTFHekoycFVPYy0xUXg5Y3hvaVAxcTZYQU53TEpxUTRTTy0tVzF1bUNuWThNcXBOQWEydXV4QjFlTl9TYmhPeE5vNkdVSlBySGl5eVNWd212NTJ1RlZscmpwYnlpWFJnMDFNUXVqYm9KOGFHN0RqMnVWX2QzWHNyQU81b2cwUV9YNUgtTzY1elhXV0hSR1RYRlE1SXYzRzBRbGY0QkFtb0ljUFJKVFNxM0ItU0h2Um5Z?oc=5",
       "fonte": "SEGS Portal Nacional",
+      "data": "15 dez 2026",
+      "sk": 20261215
+    },
+    {
+      "cat": "tendencias",
+      "titulo": "Vai reformar? Estas são as principais tendências da CASACOR 2026 para apostar",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUUZKVnRWQ1VMSkJfRFp4SlBPNlhId3ByejM5YWFzUThHNjZQc2h1WDZWQlc3d2oxWDJCU1VnWjFWT1BabzVuU1hWVnpFNHZBNzdqd1ZlTkZfS2NjT3Y0QVVDdWRvMnA1cEtnMmtXdW1ZTHFza1lpazlLYzhzc0JwNW9KT0g2ZTFMbF9uSXZyUU5JQQ?oc=5",
+      "fonte": "Casa Cor",
       "data": "15 dez 2026",
       "sk": 20261215
     },
@@ -30,14 +62,6 @@
       "titulo": "Sem participação popular, a cidade continua reproduzindo desigualdades",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZk9NTEFiTjlPYmhCN25jV0QyRGdlX0JvSzlfWGFvbWtXSzV5VkR3ajFqWlNWeFNCUFdXcmhZTTFlNDNkY3NNZTMtQU1kd1ZCNUYzZ3RwNDBGYXMybmE2NlU1cm9mTWUtenRGaVZfZHRRV2RkTGJWZ2FuYXpEUHJmV1FwaHl1aENNY295cVZta1R1czg?oc=5",
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
-      "data": "11 dez 2026",
-      "sk": 20261211
-    },
-    {
-      "cat": "tendencias",
-      "titulo": "Arquiteta com mais de 25 anos de experiência explica por que nem toda tendência de decoração funciona e como algumas escolhas podem gerar desconforto dentro de casa",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPRmtGQ2oyRXo1aEh1MFc4N1N6SnVDcHh3WWFDZEl0UzNyS1BUMWtMNEVmOXI4ZjZ1VlVFN09FSzZBeGE3a1JPRC1OTG5xZkhFT1FObFFVLUE4M1FPaEZqVHVXckpOTDR4eXVTTTczeGRobjF1eVdPOTRYOURlaVlVN01iLUdWSlNfQWUwUE8tU3lqeHdIUDItc2hUX05MeTBrOXNHMkI0c2UyaVpTQkVrckl2dWpHdEgzbEdrbFdNZ29URFF4TEVrM1EyOEM2UXVYQ0N0WWs1eHNnakxNQ1BkTnA5Tlp5N2N2aDl4VjZQNkk5MEstNXBudmIwdmlHWGNYaTNMMjg3c1ZaTlZSRVU2c2NOQjlkTHM5VFdLVU0xem5YYldvTFZn?oc=5",
-      "fonte": "Gazeta de São Paulo",
       "data": "11 dez 2026",
       "sk": 20261211
     },
@@ -74,6 +98,14 @@
       "sk": 20261204
     },
     {
+      "cat": "profissao",
+      "titulo": "Moradia digna e direito à cidade são pauta de encontro sindical de arquitetos no RJ - CUT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQanZRbTE5MFhCSFE3dUtnVWdKTlcyV0tCMExNR0s4elJOYmdfZnByR05kV2k1dFI4azVNQjV4SGVsdUoyWGtSOF9FTDBXOHVmWDdpMkhSVTV2cjM3ME5kYmpCeHhyNGJmUXViOUhaU1JqZXcwNENuSkN2bVhZT2FOQzhvbHlObjRFeXlJNlExeWFUbWhpSndGQ1o0Y0dVbUo5WnJPR3RRNnd3Y1B5el9LRUJCVlhQZzgx?oc=5",
+      "fonte": "CUT - Central Única dos Trabalhadores",
+      "data": "3 dez 2026",
+      "sk": 20261203
+    },
+    {
       "cat": "premios",
       "titulo": "Escritório de arquitetura de Brasília vence prêmio internacional de 'Firma do Ano'; veja projetos",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTXVrUVpVT2FEZk0tTnBSTUNuVmZDZ254eGxIV0R4UExhbmptdmFhbHRBcm40ODVvclVvaTF5N2FqbXpCMkg1V1dnUERrU3RmckF6YXJsVDlKNG0zVGlucXUyR1g5UXAza1pWSEtHTDZqRWU2UGtELTdLQWdSY2dlRDNPTDNudFgyWF9jejlGLWxlcUhQMDQxQUFQNUlfSFM4SHp2Nm5CeEZITHFnLUphaXIzeEpCZWxhbTN3V0FrYWF1bjBHR3RfMExEOEZEekIxN0lRQTQzQlJqZHVSVHY4ckdCSjA1OS10RXVCMlM4RnV3UdIBgAJBVV95cUxOTjlFSEJoR3ZqUnBuVldkY2JRQTVwdVhtZGFtWFRhRzdDckF2ME9xUHZmNWoxMm9PbC1wc3plU2pBMG5KR2djb3dBbUVoVkNsbXVzS0p2cWhUeTVHTGQ1bER3ZF9XVEh0bEU0clphemVHRWdQaWtFMDlOUlhCYW11c1F4NzgxUjRhM0VPWkhtQ3ZiWXZzM091M3ZCaVN4VF9hb3RFc0pzX1ZERllabkMxME9BWGk2TnR3MkZrUHIxa2tTdGlYWDlIUTdQc2dEUENoSUpubDZRUkVEdEZ0d0NNV002blg4MXFMM0NuV3E4Z04wMWg5SFFPMGJMNXN0dlN2?oc=5",
@@ -88,14 +120,6 @@
       "fonte": "Midiamax",
       "data": "1 dez 2026",
       "sk": 20261201
-    },
-    {
-      "cat": "profissao",
-      "titulo": "Brasil vai desenvolver novos padrões de arquitetura prisional para ampliar segurança e eficiência dos presídios",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM3EwWDlSeG5uM0lCaWpHLUFYQ0FTSDR0RktEMHc1ZkQ3OTFSbmJZUGo3M0x5TDdOel8yTjVPQmhrTGVTOXdlSGJlXzZsTWFGNVRDT2JnZXQyX3BDVXVKLTM4MFNJOFJ5a256X3htT2daOGlmczd4ejZaOHFsQU5HUGU3OGpnN1UzTnVTTU5LbzdKMTJTNkctRjh5UHdkczBrSlZJTVB1SnRjX1JHMVdGMy0wNENna09LRF9yZzFzclZ5TTJtUkhxMDZZYV9aVkU2SG9VZnViOUVrWWEwRnl6WHcxeFRTRWotUmxYWldOZ09VSllucE1iUUVzMA?oc=5",
-      "fonte": "www.gov.br",
-      "data": "27 nov 2026",
-      "sk": 20261127
     },
     {
       "cat": "profissao",
@@ -114,22 +138,6 @@
       "sk": 20261127
     },
     {
-      "cat": "tendencias",
-      "titulo": "Da madeira escura ao marsala: 6 tendências da CASACOR Paraíba 2026",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTg2cXVQZTZfSjB1RVB6d3ZsNzJEZE1yb1EyV21rd0N0eVZBYjhoZXZDUV96RHdob1dxZ1pQMU40UVh2dHhxaklQYTM5RkFjb3NFNG85ZVNtclJscUEtcWZsRjhfV0pwV2UyZzA5VlBSZVUwYUxnU0xVU0l3eEcycS02bk1vLWdJczhtd1NwT2hhWU56M000VjFUUDdTSW5EX05VbjRnNWFzV0JSMFZhTXd6MA?oc=5",
-      "fonte": "Casa Cor",
-      "data": "26 nov 2026",
-      "sk": 20261126
-    },
-    {
-      "cat": "profissao",
-      "titulo": "Direito à cidade e moradia digna pautam encontro nacional de sindicatos de arquitetos e urbanistas no Rio",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHQxbzhMSk5kbVVCc1FVUDlOWWpzdWlVcTduX2NqbnpDQWt4a2hNemJpcFZLN0tNUll4NHhPVFZfaHFBX2dzMnhTMU8wS09nS3FhaHhWY1R2cVo0WTgxWWlFMHhTSjFfMTJmdmpBbXpZRHdaeGlRQ2FuNFFoaVE2ajFnS2NXTl9ud3dPazhYdV9MN2QwMUFEV3VIam9DSFY4RXZMbg?oc=5",
-      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
-      "data": "25 nov 2026",
-      "sk": 20261125
-    },
-    {
       "cat": "eventos",
       "titulo": "Evento da Pós-Unifor debate como a arquitetura pode promover saúde e bem-estar",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOU1tZ01KdUlvMGtiZEJDQUpBZnludjJzYVJXa1g3SDdxQ01GazVRTlM1RHNKaVZfVnlrV1hXcm5Tc05HSUR5S3pwUS1wYVRXcW1fUUZaSE9OVXEyYVBlZHFhQ1hFLWJfc1pFUDhwWXU2RFhuZTlERXNoMlJCZGVzaHdsMi1YUXB3TkxsQXNFTEtXTmJVN2Q2V1RTX0cxc3FQMVAxdnEzRE9jV2IxLW5WUHZiQzZoWjQ?oc=5",
@@ -138,10 +146,10 @@
       "sk": 20261122
     },
     {
-      "cat": "premios",
-      "titulo": "Gustavo Utrabo vence o Record Awards 2026",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSURvTlVHSTdRU3RwUUtBdVk2SWVkX1RJRko3MUlkWnZKOHVBSjVSRFByaE8yWHB6NVNPOTVBV3FCNC10OUhTRXlaZy1PNUUtakJBVVdVYXZMTmZYNWpRa3NXWFF2MHB5d2ZnWDNwZGRfWlZjU0Y2S252MDNBQnNJSzREb21aMExu?oc=5",
-      "fonte": "Revista PROJETO",
+      "cat": "eventos",
+      "titulo": "CASACOR apresenta tema de 2027 e propõe reflexão sobre o futuro da arquitetura",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcEI0SkQ5WnhabnFENGRGZmM4YkZBMV9NNy1BeWJ0OENFWjcxeC1pSFZEVnhaN29rUFcyT3VrRDFhdkJPQUlfNVoxNThiaS1aUjNod1N3OUV4ejhXVFA3QzhVLXBSSjZzTm5MOW1NN0JmckUxaGg0TkZFdkgyY2hnX3Z3QWJ3c182OWlnYTdpcEZoYlM1Qnhyd2RWakF5SVpHSWtJOHVuQ1libTRVRWRPMm1GT29wcmZlX0FBZnZrQm1NS25PdHlIZVdCb19fODU5MEpzODhhYllmZ3F6dUHSAewBQVVfeXFMTUdiRE8weE54UzliQ1NkYjJycEhqdlVHakN0aDMxVmlfTGxMMU9kWUc2amVNbkJRT054TkZKRG11VG82cW9seTZRUWUwZmlPSHJxTjlmQ3dUd3E5ZzAycXVvaVZoaXVMS1NtVVJUVlhNLTZLY0ExVi1hQ2xial9fV2xwejlJWXZ1TVVFTHVZTDJxSE9JZ19Sa0pINjE3dTc2UFpTOV9fdlBHT1hHTmwzdlBKQXV2dFJuT1VtcW50Q0lGSUw3eWprN1BETjBxQm9idk5hMXg2S1ExT1lQXzZjZmFha2pZdHBPeFRwQl8?oc=5",
+      "fonte": "Casa e Jardim",
       "data": "19 nov 2026",
       "sk": 20261119
     },
@@ -152,14 +160,6 @@
       "fonte": "Moon BH",
       "data": "13 nov 2026",
       "sk": 20261113
-    },
-    {
-      "cat": "eventos",
-      "titulo": "Professora da Atitus apresenta pesquisa no 19º Congresso da IUMS",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc252RlJ5b2s3cGs0Yk9MY003X3hhTVAyWGxQb2Q2cUVBZ1FaM2V3czEtUkNmN2xYN2lMdTg5a0F6NnQ3b3hsRDE2UjRkVTNxLWRoQUF2LTdGRU9Bb3JUOS1qNU1iQ1FBek55SjNSd0NQUzIzZnpxaS1HWkJWVmEtZ3ZmSjdkTlFtc2ZoZzI1Tm1wV1Vybl9KaWRBam1qN3FDekdGZ1FR?oc=5",
-      "fonte": "Universidade Atitus",
-      "data": "12 nov 2026",
-      "sk": 20261112
     }
   ]
 }
