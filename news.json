@@ -1,14 +1,14 @@
 {
-  "updatedLabel": "28 de dezembro de 2026",
+  "updatedLabel": "29 de dezembro de 2026",
   "items": [
     {
       "cat": "eventos",
       "titulo": "Leo Romano: três décadas de uma arquitetura feita para emocionar",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFlDQjFjZ1pKSUIwV1hoVUZzZWV5SVpaNktlM3BBNkFsanlSb29uV2JPaFVzSkc3ZGx2NHdWbmJkNGRxSVFkNm9HZlNaZjNkLTJrNkJ0RTdzT1dCalMxUEhCWmdnYVN1RmJtVjJsUG92N0ptaUk3emJsQnV4V0pQNE9uN0dHZTRIUTVHZ282dlFDdVREVGIzc0pCdEFDLVlvem9hTlk2UkM0MGNR?oc=5",
-      "fonte": "casacor rs",
+      "fonte": "Casa Cor",
       "data": "28 dez 2026",
       "sk": 20261228,
-      "resumo": "A matéria destaca a trajetória de 30 anos do arquiteto Leo Romano, ressaltando o caráter emotivo e expressivo de sua produção arquitetônica."
+      "resumo": "O arquiteto Leo Romano celebra três décadas de trajetória profissional marcada pelo foco na expressividade e no impacto emocional de suas criações."
     },
     {
       "cat": "tendencias",
@@ -17,16 +17,7 @@
       "fonte": "Forbes Brasil",
       "data": "26 dez 2026",
       "sk": 20261226,
-      "resumo": "Um relatório recente aponta as principais diretrizes e apostas para o setor de reforma e design de banheiros para o ano de 2027."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "Seis obras acadêmicas ampliam o debate sobre arquitetura e urbanismo no Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTZpZVB4c3hCVnpJTEpaeHl3ZjdwTEl2SjFockppd1RpeEg2UEZlZ21zZWxaQ3JpMXpTQ0c4Y2tUUDk4emZ4V0xxd3hIbEswSnB6UWx4OWluUVFEVU9BYVRDc24zYmxmZzYxOUEwVEpfRHFPRVpkVk5TeUtDQUtoX24yVmZmTjFkMUZJX0N6RUZxXzVwbTNrcmd1LXhhLUpxckE?oc=5",
-      "fonte": "CAU/BR",
-      "data": "22 dez 2026",
-      "sk": 20261222,
-      "resumo": "O CAU/BR anunciou a publicação de seis títulos acadêmicos destinados a enriquecer o debate e a pesquisa em arquitetura e urbanismo no país."
+      "resumo": "Um relatório divulgado pela Forbes Brasil apresenta as principais direções e tendências que devem orientar projetos e reformas de banheiros em 2027."
     },
     {
       "cat": "eventos",
@@ -35,7 +26,16 @@
       "fonte": "GPS Brasília",
       "data": "21 dez 2026",
       "sk": 20261221,
-      "resumo": "A análise e votação da proposta legislativa voltada ao combate à misoginia pela Câmara dos Deputados foram postergadas para fevereiro de 2027."
+      "resumo": "A Câmara dos Deputados decidiu adiar a deliberação do projeto voltado ao combate à misoginia, transferindo a votação para fevereiro de 2027."
+    },
+    {
+      "cat": "profissao",
+      "titulo": "Noite de premiações, homenagens e mobilização política no Rio de Janeiro",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT19jdlJNaXUwcVE4ZmtJSklmVm9DcHRqSTZhSFZpYy1ac2F6V2o5aC13X3FYV1Q4ZW9qc2pubWpkMG5hRVUxVmczRkhnOHlvUVlhSkp3bzJVem9WRWR1WDR6Z01ETlhSM1VScGhSVVpMSXFIcjJRbm5WZ0FvQmJYckFXWFRONVluYlY2TVZuaVBvZWlGbXc?oc=5",
+      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
+      "data": "18 dez 2026",
+      "sk": 20261218,
+      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas realizou um encontro no Rio de Janeiro que reuniu homenagens, entregas de prêmios e debates de articulação política da categoria."
     },
     {
       "cat": "tendencias",
@@ -44,16 +44,16 @@
       "fonte": "ELLE Brasil",
       "data": "18 dez 2026",
       "sk": 20261218,
-      "resumo": "A publicação reúne as tendências centrais que devem nortear o mercado de decoração de interiores ao longo de 2027."
+      "resumo": "A publicação reúne as principais propostas e conceitos estéticos apontados como tendências para a decoração de interiores em 2027."
     },
     {
-      "cat": "tendencias",
-      "titulo": "Casa Vogue 50: os arquitetos, designers de interiores e paisagistas mais influentes do Brasil em 2027",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWRsdDBLX05GaG9ZVlhuQzdGQ280QlMwelVNbGhHMG1ORktGUGc0a2prRHNYZ05DZXhmX2VaMko0V1BkRVNVRWduak9iZU9lMkwybHpYQXRaMGxYNnhZME9ZdFNMb1cxT0lLay16V3l6S1FXQ3A3V1lwZ3V4YkZWRHl2VlRpRDRwS0HSAZgBQVVfeXFMTzdoZDZGWnVHdjBCNU1LNUJBWHU4cFM4RHVKME5pd0dZOGdvQjdtaEJXUkY1azUxd1FWX1I5em5nT29sZUxwUktVOE1qT0U0dXJUblR5Z2hWU3dLQjJwX05aWTQxNnJaS0JBZnVBTXF3eW1leTBnQnIzNGVMWDlmdnpfcmlwcHljRnlKNFhTVHpuOFZUTG5NeFQ?oc=5",
-      "fonte": "Casa Vogue",
-      "data": "14 dez 2026",
-      "sk": 20261214,
-      "resumo": "A Casa Vogue divulgou a seleção anual com os 50 profissionais mais expressivos do cenário brasileiro em arquitetura, interiores e paisagismo para 2027."
+      "cat": "profissao",
+      "titulo": "CAU Play oferece 17 cursos gratuitos para arquitetos e urbanistas",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1Vhd3BYOUNEZTFaRFU5RlBvZFlEVXZwTFN6YWY5NFRLT29uSlFoMHhOcm1RSHpyZlRFYTVnVkc2M3BoZllsOVh2cFJrdmFRenMyNzlHSGozdk9ObXVZMWpTRUZFcGs4QmQ3MkQxaktxWmVCQnhESmtIekhxUWFxQ3hwd3doMnZkRU1pOGUyWDA?oc=5",
+      "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
+      "data": "15 dez 2026",
+      "sk": 20261215,
+      "resumo": "A plataforma CAU Play passou a disponibilizar 17 cursos sem custos voltados à capacitação e ao aperfeiçoamento de arquitetos e urbanistas."
     },
     {
       "cat": "eventos",
@@ -62,16 +62,52 @@
       "fonte": "Diario de Cuiabá",
       "data": "11 dez 2026",
       "sk": 20261211,
-      "resumo": "O espaço representativo do Brasil na Bienal de Arquitetura de Veneza teve os nomes de sua equipe curatorial oficialmente confirmados."
+      "resumo": "Foram anunciados os profissionais escolhidos para a curadoria do Pavilhão do Brasil na Bienal de Arquitetura de Veneza."
     },
     {
       "cat": "tendencias",
-      "titulo": "20 tendências de arquitetura e decoração para 2027",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdVpicHBOV2xqVE9LX3hBaFo5cXJOTjhLVjNFSWktZVpnNlN0cFJobWZMeHpxNzNhRHFzbnFIdlI4ZHhVOTh3THRSdlJLRmh0NUx3NVU5M1VRRENhWXpSYThIQ2dySjhoOWZ0OGVmR1g5TG1GRFI5eE5lSTQ4R2daRTVR0gGHAUFVX3lxTFBXNmhRVU11MVg4RFkxT2R5VWUwQlY0SGNRVGhxU2p0Z2tuSGVnX3FlYWduSG9ibTRrQVprUmQwR24xUGltRUhLSDYyck5LSjk1Yi03Q0luNHBXb2R1OEdEMWRRYVNxbWFlNFBpUGpKbnFWUDNHUGExRndqSWF5ekpWck1TN3paSQ?oc=5",
-      "fonte": "Portobello Archtrends",
+      "titulo": "Arquiteta com mais de 25 anos de experiência explica por que nem toda tendência de decoração funciona e como algumas escolhas podem gerar desconforto dentro de casa",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPRmtGQ2oyRXo1aEh1MFc4N1N6SnVDcHh3WWFDZEl0UzNyS1BUMWtMNEVmOXI4ZjZ1VlVFN09FSzZBeGE3a1JPRC1OTG5xZkhFT1FObFFVLUE4M1FPaEZqVHVXckpOTDR4eXVTTTczeGRobjF1eVdPOTRYOURlaVlVN01iLUdWSlNfQWUwUE8tU3lqeHdIUDItc2hUX05MeTBrOXNHMkI0c2UyaVpTQkVrckl2dWpHdEgzbEdrbFdNZ29URFF4TEVrM1EyOEM2UXVYQ0N0WWs1eHNnakxNQ1BkTnA5Tlp5N2N2aDl4VjZQNkk5MEstNXBudmIwdmlHWGNYaTNMMjg3c1ZaTlZSRVU2c2NOQjlkTHM5VFdLVU0xem5YYldvTFZn?oc=5",
+      "fonte": "Gazeta de São Paulo",
+      "data": "11 dez 2026",
+      "sk": 20261211,
+      "resumo": "Com mais de 25 anos de carreira, uma arquiteta analisa como o uso indiscriminado de tendências pode comprometer a funcionalidade e o bem-estar nos ambientes residenciais."
+    },
+    {
+      "cat": "profissao",
+      "titulo": "Assistência Técnica é processo, não apenas projeto",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEUEpsRk9zNU0wWUJ1bVh3ZTcta0RGNXh1c1dRcmN4RGZTX1FtRUltQl81QWJ3VTFNd0Q5bTViakFrckhySGJ6Z2JHWTh1bHlSN1JzN0prZjRFcXV1ejVFSlFVcFdoYkduMjRqR0drampZenBlM19Pdw?oc=5",
+      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
+      "data": "10 dez 2026",
+      "sk": 20261210,
+      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas defende que a assistência técnica pública deve ser tratada como um processo amplo e contínuo, indo além da elaboração do projeto em si."
+    },
+    {
+      "cat": "eventos",
+      "titulo": "Brasil define curadores de seu pavilhão na Bienal de Arquitetura de Veneza 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHVfMzdTbmJBLVBEWEpSWDZLci00VmVoNHUyNGNNWm4tRklMcUJvUjFIX1BuZzFzc2wxeWNDR2kwVnhHMUd3dVotMU5FM1NBRC1IUnc4Wm1UdWxpQURfQmdHS29lOGNkWTdfNFMwdDlRUTR3Zlp1TWRMNDBsSGxGRXJPdHlSQ3JoTUE3c21Fc3FDbWZybWc3MS11OUpjcmZMVVU2TUk3dkc?oc=5",
+      "fonte": "Exame",
+      "data": "10 dez 2026",
+      "sk": 20261210,
+      "resumo": "O Brasil definiu os curadores que estarão à frente do pavilhão nacional na edição de 2027 da Bienal de Arquitetura de Veneza."
+    },
+    {
+      "cat": "profissao",
+      "titulo": "Fórum do Sul Global debate caminhos para fortalecer a assistência técnica e o direito à moradia",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbWgzdDVESUtpMnpZVWc2OGpTOFhUVE52MDZoTEpLWFI1RmM4ZVdvZlVzcUhXcFpnQU1hSGV4OEhub2RZbnFXbkthekEyYWNmMmFBZFNJYkhhTmlXUWlIcWNqQ2R3bEZrU2FRVzlwbjNmWW5JRUlrQ0U2OExwbGRGZ0c5cDl3TE9zeVZBeWgzWDlaNXhYYzNSOTVRNjJVRzZMYWNSbW40Mzh6MU1zbktVcWhuVWwtdw?oc=5",
+      "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "9 dez 2026",
       "sk": 20261209,
-      "resumo": "A publicação compila vinte novidades e tendências projetadas para os segmentos de arquitetura e decoração em 2027."
+      "resumo": "O Fórum do Sul Global promoveu discussões sobre estratégias para impulsionar a assistência técnica e assegurar o direito à moradia digna."
+    },
+    {
+      "cat": "tendencias",
+      "titulo": "20 tendências de arquitetura e decoração para 2027 - Archtrends",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdVpicHBOV2xqVE9LX3hBaFo5cXJOTjhLVjNFSWktZVpnNlN0cFJobWZMeHpxNzNhRHFzbnFIdlI4ZHhVOTh3THRSdlJLRmh0NUx3NVU5M1VRRENhWXpSYThIQ2dySjhoOWZ0OGVmR1g5TG1GRFI5eE5lSTQ4R2daRTVR0gGHAUFVX3lxTFBXNmhRVU11MVg4RFkxT2R5VWUwQlY0SGNRVGhxU2p0Z2tuSGVnX3FlYWduSG9ibTRrQVprUmQwR24xUGltRUhLSDYyck5LSjk1Yi03Q0luNHBXb2R1OEdEMWRRYVNxbWFlNFBpUGpKbnFWUDNHUGExRndqSWF5ekpWck1TN3paSQ?oc=5",
+      "fonte": "Archtrends - Portobello",
+      "data": "9 dez 2026",
+      "sk": 20261209,
+      "resumo": "A plataforma Archtrends compilou uma lista com vinte tendências voltadas aos segmentos de arquitetura e decoração previstas para 2027."
     },
     {
       "cat": "tendencias",
@@ -80,7 +116,7 @@
       "fonte": "Capgemini",
       "data": "9 dez 2026",
       "sk": 20261209,
-      "resumo": "Um estudo divulgado pela Capgemini delineia os principais movimentos e inovações no campo da tecnologia esperados para o ano de 2027."
+      "resumo": "Um relatório elaborado pela Capgemini mapeia as principais transformações e tendências tecnológicas esperadas para o ano de 2027."
     },
     {
       "cat": "premios",
@@ -89,7 +125,7 @@
       "fonte": "Agência Brasil",
       "data": "8 dez 2026",
       "sk": 20261208,
-      "resumo": "A Agência Brasil obteve a primeira colocação na edição do Prêmio de Jornalismo promovido pelo CAU/DF."
+      "resumo": "A Agência Brasil conquistou a primeira colocação no Prêmio CAU/DF de Jornalismo por sua cobertura na área de arquitetura e urbanismo."
     },
     {
       "cat": "premios",
@@ -98,7 +134,7 @@
       "fonte": "CicloVivo",
       "data": "4 dez 2026",
       "sk": 20261204,
-      "resumo": "Profissionais brasileiros foram laureados em uma conceituada premiação internacional dedicada a projetos de arquitetura."
+      "resumo": "Arquitetos brasileiros receberam reconhecimento em uma premiação internacional voltada a projetos de destaque no setor."
     },
     {
       "cat": "premios",
@@ -107,7 +143,7 @@
       "fonte": "Governo Federal",
       "data": "3 dez 2026",
       "sk": 20261203,
-      "resumo": "O Palácio Gustavo Capanema, bem cultural sob gestão do Ministério da Cultura, foi contemplado com um prêmio internacional voltado ao design de iluminação."
+      "resumo": "O Palácio Gustavo Capanema, equipamento cultural vinculado ao Ministério da Cultura, foi laureado em uma premiação internacional pelo seu projeto de iluminação."
     },
     {
       "cat": "premios",
@@ -116,7 +152,7 @@
       "fonte": "G1",
       "data": "2 dez 2026",
       "sk": 20261202,
-      "resumo": "Um estúdio de arquitetura sediado em Brasília conquistou a distinção de 'Firma do Ano' em premiação internacional que celebra o setor."
+      "resumo": "Um escritório sediado em Brasília recebeu o título internacional de 'Firma do Ano' em reconhecimento à qualidade de sua produção arquitetônica."
     },
     {
       "cat": "premios",
@@ -125,7 +161,7 @@
       "fonte": "Brasil de Fato",
       "data": "2 dez 2026",
       "sk": 20261202,
-      "resumo": "A capital gaúcha sediou um evento focado em debater a contribuição dos trabalhadores e da mão de obra na construção e no espaço das cidades."
+      "resumo": "Realizado em Porto Alegre, um seminário reuniu participantes para discutir a importância e a atuação dos trabalhadores na estruturação dos centros urbanos."
     },
     {
       "cat": "eventos",
@@ -134,16 +170,7 @@
       "fonte": "Midiamax",
       "data": "1 dez 2026",
       "sk": 20261201,
-      "resumo": "A reportagem aborda as soluções arquitetônicas desenvolvidas no Brasil para adaptar moradias e a malha urbana frente aos impactos de cheias e inundações extremas."
-    },
-    {
-      "cat": "eventos",
-      "titulo": "Casa no Horto aposta em design brasileiro e conexão com o verde",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWFpxdGtRQUt3SGFqT0lyWG91UkFpa25hd0RVSC1sNUpPMG1UY3dVNExkLUxITERtaVJxU1N3NGdqSWdXdlZnM2tJZW45QXZZdjd6blByczd0aV8zU1JMRlVOM2ZtMkZXTzFBWjFiUGl3Qk1ncU01eXQzSmNxd2VhX2NtNUpxM3RDLWJRS2REdnV5cmpwWHczMEpXS2pGLVFhVTFzYjIySU4?oc=5",
-      "fonte": "Casa Cor",
-      "data": "30 nov 2026",
-      "sk": 20261130,
-      "resumo": "O projeto de uma residência no Horto alia a valorização de elementos do design nacional à integração direta com áreas verdes."
+      "resumo": "A matéria analisa estratégias e intervenções da arquitetura brasileira voltadas a readequar habitações e centros urbanos aos desafios causados por enchentes extremas."
     },
     {
       "cat": "profissao",
@@ -152,34 +179,7 @@
       "fonte": "CAU/BR",
       "data": "27 nov 2026",
       "sk": 20261127,
-      "resumo": "O CAU/BR marcou para o dia 27 de novembro a formalização de acordos de cooperação técnica e a publicação de uma obra sobre arquitetura prisional."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "CAU/BR manifesta pesar pelo falecimento do arquiteto Eduardo de Castro Mello",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTk9yN3hzcnJrRzRmQ2FDaTJ0NWlLUU1LSkVhaWQ2Ykh5Y1Fqdkt4R2hEWTNnX3ZyT0R2ckJBMWNJck8wWGJJS0M5VmFRdmdlaUZwU1djdG9DYzR4UkZQU1lHOTRsUHUzcUF2YnpuVWgwUlE5SjRDZnF3V0s2aHJ4T1NLWHNiZ0NMdjdZT0xTenBldkxKTmNQRnBFWkZRM28?oc=5",
-      "fonte": "CAU/BR",
-      "data": "24 nov 2026",
-      "sk": 20261124,
-      "resumo": "O CAU/BR manifestou condolências públicas em razão do falecimento do arquiteto Eduardo de Castro Mello."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "CAU/BR apresenta ações de assistência técnica no 1º ano do Reforma Casa Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY09LWjdhYUo1NUM2bWphaVBBT3VIVG1lV3ZLY0ZIcjFYNVo4eDlCdmNJV2JTS2dkV0VpbHM3d2ZqbW1Ra0wzckZyazhDMjZ5WTlBdDdVYzhncWlGNXUtRi1tcXpmQXZqbGlzWUNJQ19tWTRPdGcxUGwyVzlkemNNS1o3TkFQY3FGb0VhVEFhRkNCZXhmX3EtaEh2cmNSMGFBVlE?oc=5",
-      "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
-      "data": "23 nov 2026",
-      "sk": 20261123,
-      "resumo": "O CAU/BR divulgou um balanço das iniciativas de assistência técnica implementadas durante o primeiro ano de vigência do Reforma Casa Brasil."
-    },
-    {
-      "cat": "profissao",
-      "titulo": "CAU/BR disponibiliza plataforma Contrate um Arquiteto para a sociedade",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMU1ZU0dmNV8yMEYxbTQzVlJCMlR6VXltVkVkMnpJU0Jsd0dTdkEyd3laN0U2ZTdWdUZ4ZGZadkp6YVhVNkNfZ3JtUFh0Y2JvWnhDdERiN2pad0lOUEdFalZGVmZlTkk0Z2VoQ1pyWjJnU2V6cVVKZHV4M1FoTUhKNTdjRklOdnk4RDVCYllKVHR1X1RadXNN?oc=5",
-      "fonte": "CAU/BR",
-      "data": "19 nov 2026",
-      "sk": 20261119,
-      "resumo": "O CAU/BR lançou publicamente a plataforma 'Contrate um Arquiteto', com o intuito de aproximar a sociedade dos profissionais habilitados."
+      "resumo": "O CAU/BR agendou para o dia 27 de novembro a formalização de acordos de cooperação institucional e a apresentação de um livro sobre arquitetura penal."
     }
   ]
 }
