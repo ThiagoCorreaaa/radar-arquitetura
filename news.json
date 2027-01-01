@@ -1,5 +1,5 @@
 {
-  "updatedLabel": "31 de dezembro de 2026",
+  "updatedLabel": "01 de janeiro de 2027",
   "items": [
     {
       "cat": "tendencias",
@@ -8,7 +8,7 @@
       "fonte": "Primeira Página",
       "data": "30 dez 2026",
       "sk": 20261230,
-      "resumo": "O avanço das ferramentas de inteligência artificial tem impactado a rotina da arquitetura, trazendo novas dinâmicas e desafios até mesmo para os profissionais mais experientes da área."
+      "resumo": "A crescente utilização de ferramentas de inteligência artificial tem provocado transformações na prática da arquitetura, impondo desafios técnicos até mesmo aos profissionais mais experientes da área."
     },
     {
       "cat": "tendencias",
@@ -17,7 +17,7 @@
       "fonte": "MONDO MODA",
       "data": "30 dez 2026",
       "sk": 20261230,
-      "resumo": "A matéria apresenta um balanço sobre as principais movimentações, estéticas e destaques que marcaram o segmento de decoração durante o ano de 2026."
+      "resumo": "O setor de decoração realiza um balanço com as principais tendências, estilos e projetos que marcaram o ano de 2026."
     },
     {
       "cat": "eventos",
@@ -26,7 +26,16 @@
       "fonte": "Casa Cor",
       "data": "29 dez 2026",
       "sk": 20261229,
-      "resumo": "A marca Le Forzz anunciou a união do conceito fitness à arquitetura por meio de sua linha Décor, com lançamento previsto para a CASACOR São Paulo de 2027."
+      "resumo": "A marca Le Forzz levará o conceito fitness para o campo da arquitetura ao apresentar uma linha Décor inédita na edição de 2027 da CASACOR São Paulo."
+    },
+    {
+      "cat": "eventos",
+      "titulo": "Unisaber apresenta na CASACOR curadoria de livros internacionais voltada a profissionais de arquitetura, arte e design",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdFg3YXM2M0xZZHVNN3pzUlFLb1pyNzBHR1BNMk1zNVJqcUZYY29DUjZtWWZMeHhiYmhzMk9KUTByU2VyNkFJdGxyWmh1SVRDMUl6RHpaQU1NOWc3ZWllM25jVE1UX0pNUlNaYWxEdVFkc3JEYzBuYWZxMkJ4WlZZajBVcHRFdm54bWJtRVF6akZqNUQ0QzRrejRDR0VOZFd6OU9JSjlGcjI4MjNPdmtwY29vNEdyc0NTQzZxRjV2Vnh1ZlFRZGdIMHljZUFnRkE?oc=5",
+      "fonte": "Casa Cor",
+      "data": "29 dez 2026",
+      "sk": 20261229,
+      "resumo": "A Unisaber preparou para a CASACOR uma seleção de obras internacionais voltadas especialmente ao público que atua em arquitetura, arte e design."
     },
     {
       "cat": "eventos",
@@ -35,7 +44,7 @@
       "fonte": "Casa Cor",
       "data": "28 dez 2026",
       "sk": 20261228,
-      "resumo": "A reportagem celebra a trajetória de trinta anos do arquiteto Leo Romano, ressaltando sua produção voltada à emoção e à expressão artística nos espaços."
+      "resumo": "A carreira do arquiteto Leo Romano ganha destaque ao celebrar trinta anos de atuação caracterizados pelo apelo emocional de seus projetos."
     },
     {
       "cat": "tendencias",
@@ -44,7 +53,7 @@
       "fonte": "Forbes Brasil",
       "data": "26 dez 2026",
       "sk": 20261226,
-      "resumo": "Um novo levantamento compilou e revelou as tendências mais expressivas voltadas a reformas e concepção de design para banheiros no horizonte de 2027."
+      "resumo": "Um estudo recente mapeou as principais referências de design e soluções para reforma e composição de banheiros voltadas para o ano de 2027."
     },
     {
       "cat": "profissao",
@@ -53,7 +62,7 @@
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "18 dez 2026",
       "sk": 20261218,
-      "resumo": "O Rio de Janeiro foi palco de uma cerimônia que combinou a entrega de prêmios e tributos à categoria a momentos de debate e articulação política para a arquitetura."
+      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas realizou no Rio de Janeiro um encontro marcado pela entrega de prêmios, homenagens a profissionais e debates políticos do setor."
     },
     {
       "cat": "tendencias",
@@ -62,16 +71,7 @@
       "fonte": "ELLE Brasil",
       "data": "18 dez 2026",
       "sk": 20261218,
-      "resumo": "A publicação reúne as principais diretrizes, cores e conceitos visuais que devem guiar os projetos de decoração ao longo de 2027."
-    },
-    {
-      "cat": "eventos",
-      "titulo": "Fundação Bienal anuncia curadores do Pavilhão do Brasil em Veneza com olhar para memória, território e sustentabilidade",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSXZ5V2RjRVhwLTZOSWNJcnl4czBrVHdMQnVfVjhvcmx2V09MYWNRTkt2RGRpZW9vTjRqU09mdXRoOFhDbkVJWndiWGNLNE9uN2EzVVRCdnB5bWhNdlhQXzFsRDBYWWxCZnQ2NUJaQktLdkhSNlFsZGlGNFczUEI0MU1iOW5xX3ZVWWliX0o5U1ZUY21VdWNNYTdxV3Q5dWdaVGxkYXZVS3BaX0ZwTDVBU1lpU3RLOHVQUF9RR3lVNjZfbzdLOU1QUVQ4anZlOG9oaktuSkdGQQ?oc=5",
-      "fonte": "Casa Cor",
-      "data": "16 dez 2026",
-      "sk": 20261216,
-      "resumo": "A Fundação Bienal divulgou a equipe curatorial do Pavilhão do Brasil em Veneza, destacando uma abordagem orientada para a sustentabilidade, o território e a memória."
+      "resumo": "A publicação reúne as principais apostas e direcionamentos estéticos que devem guiar o mercado de decoração ao longo de 2027."
     },
     {
       "cat": "profissao",
@@ -80,7 +80,7 @@
       "fonte": "Conselho de Arquitetura e Urbanismo | CAU/BR",
       "data": "15 dez 2026",
       "sk": 20261215,
-      "resumo": "O CAU Play disponibilizou um conjunto de 17 cursos gratuitos voltados à capacitação e qualificação de profissionais de arquitetura e urbanismo."
+      "resumo": "A plataforma CAU Play disponibilizou uma grade com 17 cursos gratuitos voltados à capacitação e ao aperfeiçoamento de arquitetos e urbanistas."
     },
     {
       "cat": "premios",
@@ -89,7 +89,7 @@
       "fonte": "UFMG",
       "data": "15 dez 2026",
       "sk": 20261215,
-      "resumo": "Estudantes vinculados à Escola de Arquitetura da UFMG conquistaram o reconhecimento mais elevado em uma premiação nacional do setor de design."
+      "resumo": "Estudantes da Escola de Arquitetura da UFMG foram premiados com a categoria máxima em uma conceituada premiação nacional de design."
     },
     {
       "cat": "eventos",
@@ -98,16 +98,16 @@
       "fonte": "Diario de Cuiabá",
       "data": "11 dez 2026",
       "sk": 20261211,
-      "resumo": "Foi confirmada e anunciada a curadoria responsável pela representação brasileira na Bienal de Arquitetura de Veneza."
+      "resumo": "A representação brasileira na Bienal de Arquitetura de Veneza oficializou os nomes dos curadores que coordenarão o pavilhão do país."
     },
     {
       "cat": "profissao",
-      "titulo": "Assistência Técnica é processo, não apenas projeto",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEUEpsRk9zNU0wWUJ1bVh3ZTcta0RGNXh1c1dRcmN4RGZTX1FtRUltQl81QWJ3VTFNd0Q5bTViakFrckhySGJ6Z2JHWTh1bHlSN1JzN0prZjRFcXV1ejVFSlFVcFdoYkduMjRqR0drampZenBlM19Pdw?oc=5",
+      "titulo": "Políticas públicas habitacionais devem focar em moradias existentes",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelVwWkFETXR5bGwzNERhNWFTaXh5dUg3U2ZIN0lER3Q4VEtkeTM2TXI1U0djSUhnR3JicDZFdVVHX2RfUGNhUjdJVDVXMlhBTWVLSlhBMDJhamVmOENzOUo3bWh5T0RCcHF0VjlJZkFYQlFzT3VlSnN0cHZpUEdMM0xzTi10N2ZFVlNuOHZROUE?oc=5",
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "10 dez 2026",
       "sk": 20261210,
-      "resumo": "A entidade destaca a assistência técnica em arquitetura e urbanismo como uma prática continuada e estruturante, que vai muito além da entrega pontual de projetos."
+      "resumo": "A Federação Nacional dos Arquitetos e Urbanistas aponta que o desenvolvimento de políticas públicas de habitação deve dar prioridade à recuperação e ao uso de moradias já construídas."
     },
     {
       "cat": "profissao",
@@ -116,7 +116,7 @@
       "fonte": "Federação Nacional dos Arquitetos e Urbanistas",
       "data": "9 dez 2026",
       "sk": 20261209,
-      "resumo": "O Fórum do Sul Global reuniu debates sobre alternativas viáveis para expandir a assistência técnica e assegurar o cumprimento do direito à moradia."
+      "resumo": "O Fórum do Sul Global reuniu debates sobre alternativas para expandir a assistência técnica pública e assegurar o direito à moradia para a população."
     },
     {
       "cat": "premios",
@@ -125,7 +125,7 @@
       "fonte": "GPS Brasília",
       "data": "9 dez 2026",
       "sk": 20261209,
-      "resumo": "A produção e os profissionais da arquitetura brasileira voltaram a ser celebrados e valorizados no cenário global."
+      "resumo": "A produção arquitetônica nacional foi celebrada no exterior, consolidando novos reconhecimentos para profissionais do país no cenário internacional."
     },
     {
       "cat": "tendencias",
@@ -134,7 +134,7 @@
       "fonte": "Archtrends - Portobello",
       "data": "9 dez 2026",
       "sk": 20261209,
-      "resumo": "A plataforma Archtrends elencou vinte apostas e direções que prometem influenciar a arquitetura e o design de interiores em 2027."
+      "resumo": "O portal Archtrends selecionou vinte diretrizes conceituais que prometem orientar as decisões em projetos de arquitetura e decoração para 2027."
     },
     {
       "cat": "premios",
@@ -143,7 +143,7 @@
       "fonte": "Agência Brasil",
       "data": "8 dez 2026",
       "sk": 20261208,
-      "resumo": "A Agência Brasil conquistou a premiação máxima da edição do Prêmio CAU/DF de Jornalismo por sua cobertura da área."
+      "resumo": "A Agência Brasil conquistou a primeira colocação no Prêmio CAU/DF de Jornalismo com sua cobertura da área."
     },
     {
       "cat": "premios",
@@ -152,7 +152,7 @@
       "fonte": "CicloVivo",
       "data": "4 dez 2026",
       "sk": 20261204,
-      "resumo": "Projetistas brasileiros foram contemplados com uma distinção internacional voltada ao reconhecimento de obras de excelência em arquitetura."
+      "resumo": "Arquitetos brasileiros foram agraciados em uma premiação internacional em reconhecimento à qualidade de suas criações e iniciativas sustentáveis."
     },
     {
       "cat": "premios",
@@ -161,7 +161,7 @@
       "fonte": "G1",
       "data": "2 dez 2026",
       "sk": 20261202,
-      "resumo": "Um escritório de arquitetura localizado em Brasília foi laureado como 'Firma do Ano' em uma premiação internacional por sua atuação e portfólio."
+      "resumo": "Um escritório sediado em Brasília conquistou o título internacional de 'Firma do Ano' em reconhecimento ao seu portfólio de projetos."
     },
     {
       "cat": "eventos",
@@ -170,7 +170,7 @@
       "fonte": "Midiamax",
       "data": "1 dez 2026",
       "sk": 20261201,
-      "resumo": "A reportagem investiga os caminhos e soluções desenvolvidos pela arquitetura nacional para reestruturar centros urbanos e habitações diante do impacto de enchentes severas."
+      "resumo": "A matéria discute alternativas adotadas pela arquitetura no Brasil para reformular centros urbanos e habitações impactados por enchentes severas."
     },
     {
       "cat": "profissao",
@@ -179,7 +179,7 @@
       "fonte": "CAU/BR",
       "data": "27 nov 2026",
       "sk": 20261127,
-      "resumo": "O CAU/BR agendou para o dia 27 de novembro a assinatura de termos de cooperação institucional e o lançamento oficial de uma obra dedicada à arquitetura penal."
+      "resumo": "No dia 27 de novembro, o CAU/BR apresenta uma publicação temática sobre arquitetura prisional e oficializa novas parcerias por meio de acordos de cooperação."
     }
   ]
 }
